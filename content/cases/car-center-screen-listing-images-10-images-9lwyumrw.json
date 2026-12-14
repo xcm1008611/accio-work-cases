@@ -1,0 +1,137 @@
+{
+  "slug": "car-center-screen-listing-images-10-images-9lwyumrw",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-car-center-screen-listing-images-10-images-9lwyumrw.html",
+  "share_url": "https://www.accio.com/work/share/9lwYUmrWKhcH",
+  "updated": "2026-12-02",
+  "prompt_count": 2,
+  "title": "车载中控屏 4 张实拍图出 10 张无水印主图",
+  "summary": "一位车载中控屏卖家上传 4 张实拍图，两轮对话拿到 10 张没有水印、风格统一的淘宝主图。",
+  "role": "跨境卖家",
+  "industry": "汽配",
+  "platforms": [],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "10",
+      "label": "张主图"
+    },
+    {
+      "value": "4",
+      "label": "张实拍图作参考"
+    },
+    {
+      "value": "2",
+      "label": "轮对话"
+    }
+  ],
+  "background": "这位卖家做车载中控屏，要在淘宝上架。他上传了 4 张实拍图，唯一的硬性要求是图上不能有水印。",
+  "before": [
+    "每张主图都要拍摄、修图，一张张做。",
+    "实拍图或参考图上常带水印，不能直接用。",
+    "图片各做各的，放在一起不成套。"
+  ],
+  "after": [
+    "两轮对话拿到 10 张主图，第一轮 6 张，第二轮 4 张。",
+    "以 4 张实拍图为参考，产品比例和颜色保持一致。",
+    "开头就写明“不要水印”，成图可以直接上架。"
+  ],
+  "steps": [
+    {
+      "prompt": "用我上传的 4 张实拍图，给这款车载中控屏做一套淘宝主图。要实用：不要有水印。",
+      "result": "第一轮出了 6 张主图，风格统一。",
+      "table": {
+        "head": [
+          "图片用途",
+          "张数"
+        ],
+        "rows": [
+          [
+            "主图",
+            "6"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "在这套车载中控屏的图基础上再补一批淘宝主图，同样不要水印。",
+      "result": "第二轮又出了 4 张主图，和第一轮风格一致。",
+      "table": {
+        "head": [
+          "图片用途",
+          "张数"
+        ],
+        "rows": [
+          [
+            "主图",
+            "4"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "两轮共 10 张 PNG 主图，以 4 张实拍图为参考，比例和颜色保持一致，没有水印。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/H55d080108058479b925e9d700c344621M.jpg",
+      "alt": "卖家上传的实拍图 1"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/He566ec3d6ef7402b92a3bd28dd65278aD.jpg",
+      "alt": "卖家上传的实拍图 2"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Hf847c07898e241acbacf1608902b5dccS.jpg",
+      "alt": "卖家上传的实拍图 3"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H9caa702f20e54708a1b41bdce5997c8b2.jpg",
+      "alt": "卖家上传的实拍图 4"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Abe88c61f3a6c483087cc733be5630caf1.png",
+      "alt": "车载中控屏图 1：主图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A98e744b3f7d340868875bfc5b3803a99j.png",
+      "alt": "车载中控屏图 2：主图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "统一版式和字号",
+      "text": "10 张图用同一套版式，放在一起才像一个商品页。"
+    },
+    {
+      "title": "发布前对照实物",
+      "text": "上架前拿样品对照颜色和比例，再按平台规则调整。"
+    },
+    {
+      "title": "同一对话里改图",
+      "text": "要修改就在原对话里提，前面的设定都在，不用整套重来。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "用我上传的实拍图，给【产品名称】做【6】张【淘宝/国际站】主图，不要有水印，风格统一。",
+      "note": "准备 3 到 4 张不同角度的清楚实拍图。"
+    },
+    {
+      "prompt": "在这套图基础上再补【4】张主图，风格保持一致，同样不要水印。",
+      "note": "在同一个对话里接着说。"
+    }
+  ],
+  "pitfalls": [],
+  "faq": [
+    {
+      "q": "这些图能直接上架吗？",
+      "a": "可以，上传前按平台现行规则调整尺寸和文字多少。"
+    },
+    {
+      "q": "图会和我的实物一致吗？",
+      "a": "图以你的实拍图为参考，但颜色和光线仍可能有偏差，发布前请对照实物检查。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

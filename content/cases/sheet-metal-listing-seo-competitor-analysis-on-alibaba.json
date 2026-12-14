@@ -1,0 +1,222 @@
+{
+  "slug": "sheet-metal-listing-seo-competitor-analysis-on-alibaba",
+  "stage": "listing",
+  "source_url": "https://www.accio.com/wow/usecase-sheet-metal-listing-seo-competitor-analysis-on-alibaba.html",
+  "share_url": "https://www.accio.com/work/share/Kdkxxns2Dos3",
+  "updated": "2026-08-19",
+  "prompt_count": 16,
+  "title": "钣金厂改好 4 个标题、出 16 张主图，再拆解同行",
+  "summary": "一家钣金加工厂的标题重复、主图容易让人误会，用 AI 改标题、重做主图，并分析了 3 家四星同行。",
+  "role": "外贸工厂",
+  "industry": "机械设备",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "",
+  "metrics": [
+    {
+      "value": "4",
+      "label": "个产品标题改好"
+    },
+    {
+      "value": "16",
+      "label": "张产品主图"
+    },
+    {
+      "value": "31",
+      "label": "家同行筛到 3 家"
+    },
+    {
+      "value": "128",
+      "label": "个字符，用满标题上限"
+    }
+  ],
+  "background": "这家钣金加工厂在国际站卖户外电气箱、控制柜和设备外壳，只做空壳，不做整机。标题里有重复的词，核心产品词排在后面，搜索不占优势。AI 早先生成的图又把产品画成了通风柜，还加了电子元件，买家容易看错。",
+  "before": [
+    "标题里 Custom 和 Customizable 重复，核心产品词放在最后面。",
+    "AI 生成的图认错产品，把 IP65 防水箱画成通风柜，还混进别的型号、标志和内部零件。",
+    "不清楚做得好的四星同行卖给谁、主推什么、标题怎么写。"
+  ],
+  "after": [
+    "标题把核心产品词提到前面，再补上常搜的词，用到 128 个字符的上限。",
+    "定好 4 张主图的固定模板：爆炸图、模具场景、图纸与实物对比、多角度结构图。",
+    "图里只留钣金外壳，去掉屏幕、旋钮、线缆、标签和标志。",
+    "从 31 家里筛出 3 家四星同行，分析客户、爆款和发品思路。"
+  ],
+  "steps": [
+    {
+      "prompt": "帮我优化这个标题：Custom Outdoor Laser Cut Stainless Steel Sheet Metal Fabrication Telecom Network Cabinet with Customizable Size Color",
+      "result": "去掉重复的词，把核心产品词「户外通信机柜」往前放，给了 3 个版本。推荐第一个，88 个字符，主要搜索词都照顾到了。",
+      "table": {
+        "head": [
+          "版本",
+          "标题",
+          "字符数"
+        ],
+        "rows": [
+          [
+            "A 侧重搜索",
+            "Custom Outdoor Stainless Steel Telecom Network Cabinet Laser Cut Sheet Metal Fabrication",
+            "88"
+          ],
+          [
+            "B 侧重代工",
+            "OEM ODM Outdoor Telecom Network Cabinet Stainless Steel Sheet Metal Fabrication",
+            "79"
+          ],
+          [
+            "C 侧重尺寸颜色",
+            "Custom Size Color Outdoor Telecom Equipment Cabinet Stainless Steel Sheet Metal Fabrication",
+            "91"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "给 IP65 户外防水电气箱做 4 张主图。注意，它不是通风柜，前面认错了。",
+      "result": "产品类型改对后，重新出了 4 张：爆炸图、模具场景、图纸对比、多角度结构图。箱体上的百叶只当作外观细节保留，不再当成通风柜来讲。",
+      "table": null
+    },
+    {
+      "prompt": "把 IP65 防水电气箱这个标题写长一点，尽量接近 128 个字符。",
+      "result": "加上金属柜、控制箱、工业设备这几个词，正好写到 128 个字符。没核实的认证和材质都没有加进去。",
+      "table": {
+        "head": [
+          "版本",
+          "标题",
+          "字符数"
+        ],
+        "rows": [
+          [
+            "A 侧重搜索",
+            "IP65 Waterproof Outdoor Electrical Enclosure Metal Cabinet Control Box Sheet Metal Fabrication Services for Industrial Equipment",
+            "128"
+          ],
+          [
+            "B 侧重控制柜",
+            "IP65 Waterproof Outdoor Electrical Cabinet Enclosure Metal Housing Sheet Metal Fabrication Services for Control Equipment",
+            "121"
+          ],
+          [
+            "C 长尾词",
+            "IP65 Outdoor Waterproof Electrical Enclosure Metal Control Cabinet Sheet Metal Fabrication Services for Industrial Applications",
+            "127"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "再给单门控制柜和测试仪外壳各做 4 张主图，只要空壳，不要任何电子元件。",
+      "result": "两款各出了一套 4 张图。屏幕、旋钮、线缆、标签和第三方标志全去掉，只保留钣金外壳、面板开孔和安装脚。",
+      "table": null
+    },
+    {
+      "prompt": "给感应设备的钣金外壳做 4 张主图，4 张图上的冲孔花纹必须一模一样。",
+      "result": "前两轮每张图的冲孔都对不上。后来选最准的第 2 张当母版，把前面板和侧面的孔位照搬到其他 3 张。最终 4 张都是 2048×2048，冲孔、斜顶盖和安装脚全部一致。",
+      "table": null
+    },
+    {
+      "prompt": "帮我在国际站找 3 家四星的钣金加工同行，分析他们的客户、爆款和发品思路。",
+      "result": "从 31 家里筛出 3 家。三家的第一大市场都是美国，客户以零售商和批发商为主。其中一家钣金占了九成，跟用户最像。建议用户集中做 4 条产品线。",
+      "table": {
+        "head": [
+          "同行",
+          "思路",
+          "主要市场",
+          "客户类型"
+        ],
+        "rows": [
+          [
+            "同行 A",
+            "用标准支架引流，再接定制加工",
+            "美国",
+            "线上零售商"
+          ],
+          [
+            "同行 B",
+            "CNC 加多种工艺，低起订量打样",
+            "美国",
+            "线下零售商"
+          ],
+          [
+            "同行 C",
+            "九成做钣金，最接近用户",
+            "美国、澳大利亚",
+            "批发商"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "这家钣金厂拿到 4 个改好的标题，4 条产品线共 16 张主图，还有一份 3 家四星同行的分析。建议集中做电气箱、设备外壳、控制柜和定制钣金件 4 条线，不要什么都发。主图模板和标题写法以后上新可以接着用。",
+  "images": [],
+  "takeaways": [
+    {
+      "title": "产品词往前放",
+      "text": "标题开头就写清楚是什么产品，重复的词删掉，腾出位置给其他搜索词。"
+    },
+    {
+      "title": "用满标题长度",
+      "text": "离 128 个字符还有空间，就补几个买家会搜的近义词，但不要写没有的认证和材质。"
+    },
+    {
+      "title": "卖什么就拍什么",
+      "text": "只做外壳，图上就不要有屏幕和线路，免得招来想买整机的询盘。"
+    },
+    {
+      "title": "选一张当母版",
+      "text": "AI 每张图单独画，细节容易走样。挑一张最准的当母版，再照它做其他角度。"
+    },
+    {
+      "title": "集中做几条线",
+      "text": "做得好的同行都主攻三四条产品线。先把主力做透，比铺很多不相干的产品有用。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "帮我优化这个国际站标题【粘贴原标题】：去掉重复词，核心产品词放前面，写 3 个版本，标出各有多少个字符。",
+      "note": "准备好现在的标题。"
+    },
+    {
+      "prompt": "把【产品名】的标题扩到接近 128 个字符，加上买家常搜的词，不要加没核实的认证、材质和参数，给我 3 个版本。",
+      "note": "把确认过的参数一起告诉它，比如防护等级。"
+    },
+    {
+      "prompt": "给【钣金外壳】做 4 张主图：爆炸图、模具场景、图纸与实物对比、多角度结构图。只显示空壳，不要屏幕、旋钮、线缆、标签和标志。",
+      "note": "上传几张实物图，说清楚只做外壳还是做整机。"
+    },
+    {
+      "prompt": "这 4 张图的【冲孔花纹】对不上。用第【2】张当母版，把它的面板和侧面结构原样搬到另外 3 张，重新出图。",
+      "note": "先挑出细节最准的一张。"
+    },
+    {
+      "prompt": "在国际站找【3】家【四星】的【钣金加工】同行，列出主要市场、客户类型、爆款和标题特点，再告诉我应该集中做哪几条产品线。",
+      "note": "想好要对标的类目和店铺星级。"
+    }
+  ],
+  "pitfalls": [
+    "AI 一开始把防水电气箱认成通风柜，图全要重做，所以产品类型要先说清楚。",
+    "冲孔花纹连着两轮都对不上，靠文字描述没用，改用母版照搬才解决。",
+    "图里容易多出屏幕、标志和线缆，要把不能出现的东西逐个写进要求。"
+  ],
+  "faq": [
+    {
+      "q": "标题一定要写满 128 个字符吗？",
+      "a": "不强求，但写满可以多覆盖几个搜索词。前提是别重复，也别加没核实的认证和材质。"
+    },
+    {
+      "q": "为什么图里不能有电子元件？",
+      "a": "工厂卖的是外壳，不是整机。图上有屏幕和线路，买家会以为你卖整台设备，来的询盘就不对口。"
+    },
+    {
+      "q": "4 张主图分别放什么？",
+      "a": "爆炸图、成品和模具的工厂场景、图纸与实物对比、多角度结构图。买家能看出你的加工能力和精度。"
+    },
+    {
+      "q": "同行分析看什么？",
+      "a": "看他们卖到哪些国家、客户是谁、主推什么、标题怎么写。案例里三家的第一大市场都是美国，主力产品都很集中。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 2
+}

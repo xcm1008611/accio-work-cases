@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ TYPE_NAME[ctype] }}{% endblock %}
+{% block main %}
+<div class="bar">
+  <h1>{{ TYPE_NAME[ctype] }}</h1>
+  {% if ctype == 'case' %}
+  <form class="find" method="get" action="/admin/content/case">
+    <input type="hidden" name="status" value="{{ status }}"><input type="hidden" name="changed" value="{{ changed }}">
+    <select name="stage" aria-label="环节"><option value="">全部环节</option>{% for id, name in stages %}<option value="{{ id }}"{% if stage == id %} selected{% endif %}>{{ name }}</option>{% endfor %}</select>
+    <input name="q" value="{{ q }}" placeholder="搜标题或网址名" aria-label="搜索">
+    <button class="btn lite">搜索</button>
+  </form>
+  <a class="btn" href="/admin/content/case/new">新建案例</a>
+  {% endif %}
+</div>
+{% if ctype == 'case' %}
+<div class="tabs">
+  <a href="/admin/content/case"{% if not status and not changed %} aria-current="true"{% endif %}>全部</a>
+  <a href="/admin/content/case?status=off"{% if status == 'off' %} aria-current="true"{% endif %}>已下线<i>{{ off }}</i></a>
+  <a href="/admin/content/case?changed=1"{% if changed %} aria-current="true"{% endif %}>改了还没发布</a>
+</div>
+{% endif %}
+{% if rows %}
+<div class="card table">
+<table>
+  <thead><tr><th>标题</th>{% if ctype != 'hub' %}<th>环节</th>{% endif %}{% if ctype == 'case' %}<th>状态</th>{% endif %}<th>最后改动</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr>
+    <td class="main"><a href="/admin/content/{{ r.type }}/{{ r.id }}">{{ r.title }}</a></td>
+    {% if ctype != 'hub' %}<td>{{ stage_name.get(r.stage, r.stage) }}</td>{% endif %}
+    {% if ctype == 'case' %}<td><span class="st {{ 'done' if r.status == 'on' else '' }}">{{ '已发布' if r.status == 'on' else '已下线' }}</span></td>{% endif %}
+    <td class="when">{{ r.updated_at|t }}{% if r.by_name or r.by_user %} · {{ r.by_name or r.by_user }}{% endif %}{% if r.rev > done %} <span class="st new">待发布</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% if pages > 1 %}
+{% set link = '/admin/content/' ~ ctype ~ '?status=' ~ status ~ '&changed=' ~ changed ~ '&stage=' ~ stage ~ '&q=' ~ (q|urlencode) ~ '&page=' %}
+<p class="pager">
+  {% if page > 1 %}<a class="btn lite" href="{{ link }}{{ page - 1 }}">上一页</a>{% endif %}
+  <span>{{ page }} / {{ pages }}（共 {{ total }} 个）</span>
+  {% if page < pages %}<a class="btn lite" href="{{ link }}{{ page + 1 }}">下一页</a>{% endif %}
+</p>
+{% endif %}
+{% else %}
+<p class="empty">没有符合的内容</p>
+{% endif %}
+{% endblock %}

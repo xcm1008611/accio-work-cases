@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% set tab = 'accounts' %}
+{% block title %}账号{% endblock %}
+{% block main %}
+<div class="bar"><h1>账号</h1>{% if ok %}<span class="msg" role="status">已保存</span>{% endif %}</div>
+<div class="card table">
+<table>
+  <thead><tr><th>账号</th><th>姓名</th><th>身份</th><th>上次登录</th><th></th></tr></thead>
+  <tbody>
+  {% for a in rows %}
+  <tr{% if not a.active %} class="off"{% endif %}>
+    <td class="main">{{ a.username }}</td><td>{{ a.name }}</td><td>{{ ROLE_NAME[a.role] }}{% if not a.active %} · 已停用{% endif %}</td>
+    <td class="when">{{ a.last_login|t or '—' }}</td>
+    <td class="ops">
+      <form method="post" action="/admin/accounts/{{ a.id }}"><input type="hidden" name="csrf" value="{{ me.csrf }}"><input type="hidden" name="act" value="password">
+        <input name="password" type="password" autocomplete="new-password" minlength="{{ MIN_PASSWORD }}" required placeholder="新密码" aria-label="{{ a.username }} 的新密码"><button class="btn lite">重设密码</button></form>
+      {% if a.id != me.id %}<form method="post" action="/admin/accounts/{{ a.id }}"><input type="hidden" name="csrf" value="{{ me.csrf }}"><input type="hidden" name="act" value="toggle"><button class="btn lite">{{ '停用' if a.active else '启用' }}</button></form>{% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<form class="card form add" method="post" action="/admin/accounts">
+  <h2>加一个账号</h2>
+  <input type="hidden" name="csrf" value="{{ me.csrf }}">
+  <div class="row">
+    <label>账号<input name="username" value="{{ form.username if form else '' }}" required pattern="[A-Za-z0-9._\-]{3,32}" placeholder="字母或数字" autocomplete="off"></label>
+    <label>姓名<input name="name" value="{{ form.name if form else '' }}" maxlength="40"></label>
+    <label>初始密码<input name="password" type="password" autocomplete="new-password" minlength="{{ MIN_PASSWORD }}" required placeholder="至少 {{ MIN_PASSWORD }} 位"></label>
+    <label>身份<select name="role"><option value="staff">运营</option><option value="owner"{% if form and form.role == 'owner' %} selected{% endif %}>管理员</option></select></label>
+  </div>
+  {% if error %}<p class="msg bad" role="alert">{{ error }}</p>{% endif %}
+  <p class="acts"><button class="btn">添加</button></p>
+</form>
+{% endblock %}

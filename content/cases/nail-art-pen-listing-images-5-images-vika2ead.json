@@ -1,0 +1,138 @@
+{
+  "slug": "nail-art-pen-listing-images-5-images-vika2ead",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-nail-art-pen-listing-images-5-images-vika2ead.html",
+  "share_url": "https://www.accio.com/work/share/ViKA2EADzA6T",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "5 张实拍一句话出 5 张美甲笔主图，颜色不走样",
+  "summary": "一位美甲笔卖家上传 5 张实拍，一句话拿到 5 张颜色按实物的商品主图，三个平台共用。",
+  "role": "外贸工厂",
+  "industry": "美妆个护",
+  "platforms": [
+    "阿里国际站",
+    "1688"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "张商品主图"
+    },
+    {
+      "value": "5",
+      "label": "张卖家实拍作参考"
+    },
+    {
+      "value": "1",
+      "label": "轮对话"
+    }
+  ],
+  "background": "这位卖家做美甲笔，要在阿里国际站、1688 和淘宝上架。他上传了 5 张实拍，唯一硬要求是颜色必须和实物一致。",
+  "before": [
+    "每张美甲笔图都要拍摄、修图。",
+    "三个平台的版式和文案要分开做。",
+    "渲染出来的笔身和色号颜色对不上。"
+  ],
+  "after": [
+    "用 5 张实拍做参考，一轮出了 5 张图。",
+    "一套视觉风格在三个渠道共用。",
+    "开头就讲明：颜色按实物。"
+  ],
+  "steps": [
+    {
+      "prompt": "用这 5 张实拍，给这款美甲笔做一套国际站、1688 和淘宝用的商品主图。要实用：颜色按实物。（附 5 张实拍图）",
+      "result": "一轮出了 5 张：主图、细节图、使用场景图、材质图和尺寸说明图，风格统一。",
+      "table": {
+        "head": [
+          "序号",
+          "图片用途"
+        ],
+        "rows": [
+          [
+            "1",
+            "主图"
+          ],
+          [
+            "2",
+            "细节图"
+          ],
+          [
+            "3",
+            "使用场景图"
+          ],
+          [
+            "4",
+            "材质图"
+          ],
+          [
+            "5",
+            "尺寸说明图"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "交付 5 张 PNG 商品图，外加卖家原有的 5 张实拍。美甲笔的比例和颜色前后一致。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/H4ef6f528544a47c68fb120d256935b4aK.jpg",
+      "alt": "卖家上传的实拍图 1"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H07a7dd3ed68b4d4a8ee786d4146e5411c.jpg",
+      "alt": "卖家上传的实拍图 2"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Hf42392c45e71482792d1e7b53edf828fQ.jpg",
+      "alt": "卖家上传的实拍图 3"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Hb5fd4a0e7ba74226be2cca4cb8fabd7fa.jpg",
+      "alt": "卖家上传的实拍图 4"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H0f7d327f385e4a1ab2fd0923b94be2eap.jpg",
+      "alt": "卖家上传的实拍图 5"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ac5f1935ceeaa4678a2a03c84b55eb29co.png",
+      "alt": "美甲笔第 1 张：主图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "先讲底线再讲风格",
+      "text": "美妆类先说「颜色按实物」，比写风格形容词更能避免色差投诉。"
+    },
+    {
+      "title": "一套图多个平台",
+      "text": "一开始就把三个平台一起讲清楚，不用分开做。"
+    },
+    {
+      "title": "卖点要能核实",
+      "text": "只放尺寸、材质这些能核对的内容，不编成分或功效。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "用我上传的【几张】实拍，给【产品名称】做一套【阿里国际站、1688 等平台】商品主图，颜色必须按实物。",
+      "note": "准备多角度实拍，最好有颜色清楚的近景。"
+    }
+  ],
+  "pitfalls": [
+    "色号类产品对颜色要求高，发布前要和实物在日光下逐个比对。"
+  ],
+  "faq": [
+    {
+      "q": "颜色会和实物一样吗？",
+      "a": "出图以实拍为准，但仍可能有色差，发布前最好拿实物比一比。"
+    },
+    {
+      "q": "能多做几张吗？",
+      "a": "能，在同一对话里提出，新图会沿用原风格。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}登录{% endblock %}
+{% block main %}
+<form class="card login" method="post" action="/admin/login">
+  <p class="brand"><img src="/admin/static/logo.svg" alt="Accio" height="26"><b>Work</b><span>运营后台</span></p>
+  <input type="hidden" name="next" value="{{ next or '' }}">
+  <label>账号<input name="username" value="{{ username or '' }}" autocomplete="username" required autofocus></label>
+  <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+  {% if error %}<p class="msg bad" role="alert">{{ error }}</p>{% endif %}
+  <button class="btn">登录</button>
+</form>
+{% endblock %}

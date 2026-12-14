@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}{{ d.title if d else '新建案例' }}{% endblock %}
+{% block main %}
+<p class="back"><a href="/admin/content/{{ 'hub' if ctype == 'site' else ctype }}">← {{ TYPE_NAME['hub' if ctype == 'site' else ctype] }}</a></p>
+<div class="split edit">
+  <form class="card" id="doc-form" method="post" action="/admin/content/{{ ctype }}/{{ d.id if d else 'new' }}">
+    <input type="hidden" name="csrf" value="{{ me.csrf }}">
+    <div class="bar"><h1>{{ d.title if d else '新建案例' }}</h1><button class="btn lite" type="button" id="raw-toggle" hidden>改原文</button></div>
+    {% if errors %}<ul class="errors" role="alert">{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
+    <div id="editor"></div>
+    <textarea name="data" id="doc-data" rows="30" spellcheck="false" aria-label="内容原文">{{ data_text }}</textarea>
+    <textarea id="editor-config" hidden>{{ ecfg }}</textarea>
+  </form>
+  <aside class="side">
+    <div class="card handle">
+      {% if ctype == 'case' %}
+      <fieldset class="seg"><legend>状态</legend>
+        <label><input type="radio" name="status" value="on" form="doc-form"{% if not d or d.status == 'on' %} checked{% endif %}><span>发布</span></label>
+        <label><input type="radio" name="status" value="off" form="doc-form"{% if d and d.status == 'off' %} checked{% endif %}><span>下线</span></label>
+      </fieldset>
+      {% endif %}
+      <p class="acts">
+        <button class="btn" form="doc-form" name="act" value="save">保存</button>
+        {% if d %}<button class="btn lite" form="doc-form" name="act" value="preview">保存并预览</button>{% endif %}
+      </p>
+      {% if ok %}<p class="msg" role="status">已保存</p>{% endif %}
+      {% if d and unpublished %}<p><a class="st new" href="/admin/publish">改动还没发布 →</a></p>{% endif %}
+      {% if d %}<p class="meta">{{ d.updated_at|t }} {{ d.by_name or d.by_user or '导入' }} 改的{% if d.status == 'on' %} · <a href="/{{ page }}" target="_blank" rel="noopener">看线上这一页</a>{% endif %}</p>{% endif %}
+    </div>
+    {% if versions %}
+    <div class="card">
+      <h2>以前的版本</h2>
+      <ul class="versions">
+        {% for v in versions %}
+        <li><span><time>{{ v.at|t }}</time>{{ v.admin_name }}</span>
+          <form method="post" action="/admin/content/{{ ctype }}/{{ d.id }}/restore"><input type="hidden" name="csrf" value="{{ me.csrf }}"><input type="hidden" name="version" value="{{ v.id }}"><button class="mini">恢复</button></form></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/admin/static/editor.js?v=2" defer></script>{% endblock %}

@@ -1,0 +1,203 @@
+{
+  "slug": "alibaba-storefront-text-audit-full-optimization-report",
+  "stage": "ops",
+  "source_url": "https://www.accio.com/wow/usecase-alibaba-storefront-text-audit-full-optimization-report.html",
+  "share_url": "https://www.accio.com/work/share/L8q5zbiujFtY",
+  "updated": "2026-12-03",
+  "prompt_count": 4,
+  "title": "查出店铺首页 7 处英文问题并出带截图的整改报告",
+  "summary": "一家 12 年无纺布工厂的国际站首页中式英文多，4 句话查出 7 类以上问题，拿到带标注截图的整改报告。",
+  "role": "外贸工厂",
+  "industry": "美妆个护",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "",
+  "metrics": [
+    {
+      "value": "7+",
+      "label": "个问题模块"
+    },
+    {
+      "value": "4",
+      "label": "处首页严重中式英文"
+    },
+    {
+      "value": "5",
+      "label": "张标注截图"
+    },
+    {
+      "value": "1",
+      "label": "份整合整改报告"
+    }
+  ],
+  "background": "这是一家杭州的无纺布工厂，做了 12 年，有 SGS 验厂认证，在阿里国际站开店。工厂资质不错，但店铺英文文案问题很多：中式英文、露出内部编号、文字被截断。海外买家一看就觉得不专业，白白浪费了认证带来的信任。",
+  "before": [
+    "首页标语里有「panoramic attack」「Super Greater」这类中式英文，海外买家看了觉得很业余。",
+    "类目导航露出内部排序编号（1_、2_、4_），类目名还用了单数。",
+    "产品标题前面堆着「High Quality」「Hot Selling」这类空词，占了最值钱的搜索位置。",
+    "「One-Stop Product Sov」这种被截断的文字和多余标点，让店铺显得粗糙。"
+  ],
+  "after": [
+    "把店铺所有文字系统查了一遍，每处错误都给出地道的英文替换文案。",
+    "用不同颜色的框在截图上标出每个问题的位置，并写明后台在哪里改。",
+    "统一类目命名规则：去掉内部编号，集合类目用复数。",
+    "把几轮检查的结果合成一份报告，所有截图和改前改后对照都在里面。"
+  ],
+  "steps": [
+    {
+      "prompt": "帮我看看这个国际站店铺的文字有什么问题，哪些地方可以优化。",
+      "result": "找出首页标语里严重的中式英文、类目导航露出的内部编号，以及堆关键词的产品标题，并逐条给出改前改后的建议。",
+      "table": {
+        "head": [
+          "问题位置",
+          "原文",
+          "建议改为"
+        ],
+        "rows": [
+          [
+            "首屏标语",
+            "The panoramic attack...",
+            "Explore Our Factory: An Immersive 360° Virtual Tour"
+          ],
+          [
+            "服务说明",
+            "Minor customization (Minor means...)",
+            "Flexible Customization: Custom Logo, Graphic Packaging"
+          ],
+          [
+            "类目导航",
+            "1_Hair_Removal_Essentials",
+            "Hair Removal & Waxing Essentials"
+          ],
+          [
+            "产品标题",
+            "Wholesale Custom Professional High Quality...",
+            "核心产品词放最前，删掉空洞形容词"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "这段文字有问题吗？（附「One-Stop Product Sov」截图）",
+      "result": "确认「Sov」是被截断或拼错的词，原意应该是「Solutions」。按不同的业务侧重，给了 4 种专业写法。",
+      "table": {
+        "head": [
+          "侧重点",
+          "建议写法",
+          "适用情况"
+        ],
+        "rows": [
+          [
+            "整体方案",
+            "One-Stop Product Solutions",
+            "研发、开模、生产、包装都做"
+          ],
+          [
+            "服务",
+            "One-Stop Product Services",
+            "OEM、定制和配套服务"
+          ],
+          [
+            "采购",
+            "One-Stop Product Sourcing",
+            "全品类打包采购"
+          ],
+          [
+            "代工",
+            "One-Stop OEM / ODM Solutions",
+            "强调定制生产能力"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "用截图把这些问题具体在哪儿标给我看，我好去找。",
+      "result": "做了 4 张标注截图，用红、橙、蓝、紫四种颜色的框，标出买家方案横幅、首屏横幅、类目卡片和导航上的每个问题，并写明后台对应的修改路径。",
+      "table": null
+    },
+    {
+      "prompt": "把两轮检查发现的问题合到一份文档里，带上截图。",
+      "result": "交付一份完整报告，涵盖 7 个以上问题模块、5 张标注截图、每处问题的后台修改路径，以及完整的改前改后对照表。",
+      "table": null
+    }
+  ],
+  "output": "一份整合好的店铺文案整改报告。从首屏的中式英文、被截断的方案文字，到露出的类目编号和堆词标题，7 个以上问题模块都标在 5 张截图上，每处都附了后台修改路径和专业英文替换文案。",
+  "images": [],
+  "takeaways": [
+    {
+      "title": "中式英文最伤信任",
+      "text": "机翻的标语会让专业买家觉得工厂不靠谱。首页标语、横幅这些显眼位置，一定要换成地道英文。"
+    },
+    {
+      "title": "别露内部编号",
+      "text": "1_、2_ 这类排序前缀和内部料号，放在导航和标题里会拉低专业感。后台排序可以用，前台名称要干净。"
+    },
+    {
+      "title": "标题核心词放前面",
+      "text": "手机端买家只看得到标题前 40–50 个字符。「High Quality」「Hot Selling」对搜索没帮助，删掉，把产品词提前。"
+    },
+    {
+      "title": "截图标注好落地",
+      "text": "光说哪里有问题，运营不好找。用彩色框在截图上标出来，再写清后台路径，拿到就能改。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "帮我检查这个国际站店铺首页的英文文案：【店铺链接】。找出中式英文、截断文字、内部编号和堆词标题，每处给出改前改后建议。",
+      "note": "准备好店铺首页链接。"
+    },
+    {
+      "prompt": "这段文字有没有问题？如果有，按不同业务侧重给我几种专业写法。【附上截图】",
+      "note": "把有疑问的那一块截图发过去。"
+    },
+    {
+      "prompt": "把刚才找出的问题在店铺截图上用不同颜色的框标出来，再告诉我后台在哪里改。",
+      "note": "适合交给运营或装修同事照着改。"
+    },
+    {
+      "prompt": "把前面几轮检查的所有问题合成一份报告，带上标注截图和改前改后对照表。",
+      "note": "可以指定输出格式，比如 Word 或 Markdown。"
+    }
+  ],
+  "pitfalls": [
+    "「One-Stop Product Sov」这类截断文字不容易一眼发现，要单独截图确认原意。",
+    "问题分散在两轮检查里，最后要专门合成一份，不然容易漏改。"
+  ],
+  "faq": [
+    {
+      "q": "中式英文为什么会影响询盘？",
+      "a": "专业 B2B 买家会把英文差和生产标准低联系起来。像「panoramic attack」这种句子，会让买家觉得供应商不注重细节，询盘转化就下降了。"
+    },
+    {
+      "q": "产品标题为什么不要写 High Quality、Hot Selling？",
+      "a": "这些泛泛的形容词在国际站搜索里几乎没有权重，还占掉手机端买家能看到的前 40–50 个字符，把真正的产品词挤出视线。"
+    },
+    {
+      "q": "国际站店铺的类目名在哪里改？",
+      "a": "在国际站后台的产品管理里找产品分组。去掉数字前缀，集合类目用复数（如 Towels 而不是 Towel），名称尽量用买家会搜的词。"
+    },
+    {
+      "q": "多久检查一次店铺英文文案？",
+      "a": "每次新增装修模块、做季节活动或更新产品线时都查一遍。平时建议每季度查一次。"
+    }
+  ],
+  "images_hidden": [
+    {
+      "src": "https://sc02.alicdn.com/kf/A46ea2fc119ee45ceb66da9d894f9155a0.png",
+      "alt": "买家方案横幅：4 处文字错误分别用红、橙、蓝、紫框标出",
+      "reason": "未逐张审核，按环节先隐藏"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A39fef733901249928085d1f2f92eb2ddN.png",
+      "alt": "类目导航和产品标题：露出的内部编号和堆词问题已高亮",
+      "reason": "未逐张审核，按环节先隐藏"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A37c41f9e53e448aa9eed15601806eac7f.png",
+      "alt": "首屏横幅：「Make Disposable Super Great」被标为不专业的表达",
+      "reason": "未逐张审核，按环节先隐藏"
+    }
+  ],
+  "batch": 3
+}

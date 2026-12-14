@@ -1,0 +1,14 @@
+# 本机数据：后台的库、测试账号、预览页面（里面有账号和访客提交的内容，不上传）
+backend/data/
+# 装在本机的依赖，按 backend/requirements.txt 重装
+backend/.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# 生成出来的页面，运行 python3 build.py 重新生成
+/site/
+/site.new/
+/site.old/
+# 没放进网站的译稿、审稿备注、翻译原件
+content/review/
+tools/translate-all/out/

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{% block title %}{% endblock %}｜Accio Work 运营后台</title>
+<link rel="icon" href="/admin/static/favicon.svg">
+<link rel="stylesheet" href="/admin/static/admin.css?v=6">
+</head>
+<body{% if not me %} class="bare"{% endif %}>
+{% if me %}
+<header class="top">
+  <a class="brand" href="/admin/"><img src="/admin/static/logo.svg" alt="Accio" height="22"><b>Work</b><span>运营后台</span></a>
+  <nav>
+    {% for key, kk in KINDS.items() %}
+    <a href="/admin/{{ key }}"{% if kind == key %} aria-current="page"{% endif %}>{{ kk.title }}{% if new and new[key] %}<i>{{ new[key] }}</i>{% endif %}</a>
+    {% endfor %}
+    <span class="sep"></span>
+    <a href="/admin/content/case"{% if tab == 'case' %} aria-current="page"{% endif %}>案例</a>
+    <a href="/admin/content/guide"{% if tab == 'guide' %} aria-current="page"{% endif %}>指南</a>
+    <a href="/admin/content/hub"{% if tab == 'hub' %} aria-current="page"{% endif %}>栏目</a>
+    {% if me.role == 'owner' %}<span class="sep"></span><a href="/admin/accounts"{% if tab == 'accounts' %} aria-current="page"{% endif %}>账号</a>{% endif %}
+  </nav>
+  <div class="me">
+    <a class="pub{% if pending %} on{% endif %}" href="/admin/publish"{% if tab == 'publish' %} aria-current="page"{% endif %}>发布{% if pending %}<i>{{ pending }}</i>{% endif %}</a>
+    <a href="/admin/password">{{ me.name or me.username }}</a>
+    <form method="post" action="/admin/logout"><input type="hidden" name="csrf" value="{{ me.csrf }}"><button class="link">退出</button></form>
+  </div>
+</header>
+{% endif %}
+<main>{% block main %}{% endblock %}</main>
+{% block scripts %}{% endblock %}
+</body>
+</html>

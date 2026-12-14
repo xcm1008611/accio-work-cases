@@ -1,0 +1,131 @@
+{
+  "slug": "cummins-engine-part-listing-images-5-images-ccdykddl",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-cummins-engine-part-listing-images-5-images-ccdykddl.html",
+  "share_url": "https://www.accio.com/work/share/CcDyKDDlMgpT",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "发动机配件 6 张实拍图一句话出 5 张商品图",
+  "summary": "一位发动机配件卖家上传 6 张实拍图，一句话拿到 5 张突出卖点、标有尺寸规格的国际站商品图。",
+  "role": "贸易公司",
+  "industry": "汽配",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "张商品图"
+    },
+    {
+      "value": "6",
+      "label": "张实拍图作参考"
+    },
+    {
+      "value": "1",
+      "label": "轮对话"
+    }
+  ],
+  "background": "这位卖家做柴油发动机配件，在阿里国际站上架。他上传了 6 张实拍图，要求图上突出卖点并标出尺寸和规格。",
+  "before": [
+    "配件实拍图多在仓库拍，背景杂乱，不能直接上架。",
+    "每张图都要修图、排版，一张张做。",
+    "图上不标尺寸，买家要反复来问能不能配。"
+  ],
+  "after": [
+    "一句话拿到 5 张商品图。",
+    "以 6 张实拍图为参考，配件外观和比例保持一致。",
+    "细节、使用场景、材质和尺寸图一次配齐。"
+  ],
+  "steps": [
+    {
+      "prompt": "用我上传的 6 张实拍图，给这款发动机配件做一套阿里国际站商品图。要实用：突出卖点，标出尺寸和规格。",
+      "result": "一次出了 5 张：2 张细节图、1 张使用场景图、1 张材质图和 1 张尺寸图。",
+      "table": {
+        "head": [
+          "图片用途",
+          "张数"
+        ],
+        "rows": [
+          [
+            "细节图",
+            "2"
+          ],
+          [
+            "使用场景图",
+            "1"
+          ],
+          [
+            "材质图",
+            "1"
+          ],
+          [
+            "尺寸图",
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "一轮共 5 张 PNG 商品图，以 6 张实拍图为参考，覆盖细节、场景、材质和尺寸，可用于国际站商品页和详情页。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/H9bacf30e57c6427fae35372030d91152y.jpg",
+      "alt": "卖家上传的实拍图 1"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H89c2fd27593946db9e30a8f4e4993c75h.jpg",
+      "alt": "卖家上传的实拍图 2"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H45b99fdda7884040bb93311184338e12F.jpg",
+      "alt": "卖家上传的实拍图 3"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Hfc3da3095fc94bab807417419ffca36eM.jpg",
+      "alt": "卖家上传的实拍图 4"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H9fb326a16c2e4cea9f0b8428f83badd2y.jpg",
+      "alt": "卖家上传的实拍图 5"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H65b4ec495adb452292cd1da97657ca20e.jpg",
+      "alt": "卖家上传的实拍图 6"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "实拍图多传几张",
+      "text": "配件结构复杂，多传几个角度的实拍图，生成的图更贴近实物。"
+    },
+    {
+      "title": "卖点要能核实",
+      "text": "图上只写尺寸、材质、包装这类能核实的信息，不编等级或性能。"
+    },
+    {
+      "title": "主图详情分开要",
+      "text": "主图和详情图回答买家不同的问题，可以在同一个对话里一起要。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "用我上传的实拍图，给【配件名称】做一套阿里国际站商品图，包括细节、使用场景、材质和尺寸图，突出【卖点】，标出【尺寸、型号和规格】。",
+      "note": "准备几张不同角度的实拍图和适配型号、尺寸资料。"
+    }
+  ],
+  "pitfalls": [],
+  "faq": [
+    {
+      "q": "这些图能直接用在阿里国际站吗？",
+      "a": "可以，上传前按平台现行规则调整尺寸和文字多少。"
+    },
+    {
+      "q": "图会和我的实物一致吗？",
+      "a": "图以你的实拍图为参考，但颜色和光线仍可能有偏差，发布前请对照实物检查。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

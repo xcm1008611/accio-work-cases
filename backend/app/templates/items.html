@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}{{ k.title }}{% endblock %}
+{% block main %}
+<div class="bar">
+  <h1>{{ k.title }}</h1>
+  <form class="find" method="get" action="/admin/{{ kind }}">
+    <input type="hidden" name="status" value="{{ status or 'all' }}">
+    <input name="q" value="{{ q }}" placeholder="搜内容、联系方式、备注" aria-label="搜索">
+    <button class="btn lite">搜索</button>
+  </form>
+  <a class="btn lite" href="/admin/{{ kind }}/export.csv?status={{ status or 'all' }}&amp;q={{ q|urlencode }}">导出表格</a>
+</div>
+<div class="tabs">
+  {% for key, name in STATUSES %}
+  <a href="/admin/{{ kind }}?status={{ key }}{% if q %}&amp;q={{ q|urlencode }}{% endif %}"{% if status == key %} aria-current="true"{% endif %}>{{ name }}<i>{{ counts.get(key, 0) }}</i></a>
+  {% endfor %}
+  <a href="/admin/{{ kind }}?status=all{% if q %}&amp;q={{ q|urlencode }}{% endif %}"{% if not status %} aria-current="true"{% endif %}>全部<i>{{ all_count }}</i></a>
+</div>
+{% if rows %}
+<div class="card table">
+<table>
+  <thead><tr><th>时间</th>{% for col, label, show in k.fields %}{% if show %}<th>{{ label }}</th>{% endif %}{% endfor %}<th>状态</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr>
+    <td class="when">{{ r.created_at|t }}</td>
+    {% for col, label, show in k.fields %}{% if show %}
+    <td{% if col == k.main %} class="main"{% endif %}>{% if col == k.main %}<a href="/admin/{{ kind }}/{{ r.id }}">{{ r[col] }}</a>{% else %}{{ r[col] }}{% endif %}</td>
+    {% endif %}{% endfor %}
+    <td><span class="st {{ r.status }}">{{ STATUS_NAME[r.status] }}</span></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% if pages > 1 %}
+<p class="pager">
+  {% if page > 1 %}<a class="btn lite" href="/admin/{{ kind }}?status={{ status or 'all' }}&amp;q={{ q|urlencode }}&amp;page={{ page - 1 }}">上一页</a>{% endif %}
+  <span>{{ page }} / {{ pages }}</span>
+  {% if page < pages %}<a class="btn lite" href="/admin/{{ kind }}?status={{ status or 'all' }}&amp;q={{ q|urlencode }}&amp;page={{ page + 1 }}">下一页</a>{% endif %}
+</p>
+{% endif %}
+{% else %}
+<p class="empty">{% if q %}没搜到{% else %}这里还没有{{ k.title }}{% endif %}</p>
+{% endif %}
+{% endblock %}

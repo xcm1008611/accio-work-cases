@@ -1,0 +1,135 @@
+{
+  "slug": "cordless-rotary-polisher-lifestyle-frames-9-images-h90ywvmb",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-cordless-rotary-polisher-lifestyle-frames-9-images-h90ywvmb.html",
+  "share_url": "https://www.accio.com/work/share/H90YwvmbI1XD",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "无线抛光机一句话出 9 张场景套图",
+  "summary": "一位无线抛光机卖家要在国际站上架，一句话拿到 9 张突出卖点、标有尺寸规格的场景套图。",
+  "role": "外贸工厂",
+  "industry": "五金工具",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "9",
+      "label": "张场景套图"
+    },
+    {
+      "value": "1",
+      "label": "轮对话"
+    },
+    {
+      "value": "8",
+      "label": "种图片用途"
+    }
+  ],
+  "background": "这位卖家做无线抛光机，在阿里国际站上架。他想要一套能体现使用场景的图，要求突出卖点并标出尺寸和规格。",
+  "before": [
+    "场景图要找场地、找模特拍摄，一张张做。",
+    "主图、详情、场景各做各的，风格不统一。",
+    "生成的图颜色和比例容易和实物对不上。"
+  ],
+  "after": [
+    "一句话拿到 9 张图。",
+    "主图、细节、场景、材质、尺寸、包装、卖点、模特图一次配齐。",
+    "开头写明“突出卖点、标出尺寸规格”，图上信息买家一看就懂。"
+  ],
+  "steps": [
+    {
+      "prompt": "给这款无线抛光机做一套场景图，用在阿里国际站。要实用：突出卖点，标出尺寸和规格。",
+      "result": "一次出了 9 张：主图、细节图、使用场景图、材质图、尺寸图、包装图、卖点图、模特图，外加一张主图备选。",
+      "table": {
+        "head": [
+          "图片用途",
+          "张数"
+        ],
+        "rows": [
+          [
+            "主图",
+            "2"
+          ],
+          [
+            "细节图、使用场景图",
+            "各 1"
+          ],
+          [
+            "材质图、尺寸图",
+            "各 1"
+          ],
+          [
+            "包装图、卖点图",
+            "各 1"
+          ],
+          [
+            "模特图",
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "一轮共 9 张 PNG 场景套图，覆盖 8 种用途，风格统一，可用于国际站商品页和详情页。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/Af0aa7ddaf0aa4e6289d8f9a0ce46245aD.png",
+      "alt": "无线抛光机图 1：主图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A21589f85b40b4302a802b42d0f6d76f9t.png",
+      "alt": "无线抛光机图 2：细节图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ae8d4de5f7b6d42489bd10e7af33841d75.png",
+      "alt": "无线抛光机图 3：使用场景图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/H5e0575fd4127404bafb8955c11e6a0caT.jpg",
+      "alt": "无线抛光机图 4：材质图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Hebc6ae24bd0e44ea907cb9a1288de186x.jpg",
+      "alt": "无线抛光机图 5：尺寸图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/He885d8540c504345ae66546ad041a49eO.jpg",
+      "alt": "无线抛光机图 6：包装图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "先说限制再说风格",
+      "text": "开头写明“突出卖点”，比任何风格形容词都更有用。"
+    },
+    {
+      "title": "同一对话里改图",
+      "text": "要修改就在原对话里提，前面的设定都在，不用整套重来。"
+    },
+    {
+      "title": "当作初稿来审",
+      "text": "图是智能体出的，转速、电池这类参数仍要人来核对。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "给【产品名称】做一套阿里国际站场景图，包括主图、细节、使用场景、材质、尺寸、包装、卖点和模特图，突出【卖点】，标出【尺寸和规格】。",
+      "note": "准备产品参考图、主要卖点和规格参数。"
+    }
+  ],
+  "pitfalls": [],
+  "faq": [
+    {
+      "q": "这些图能直接用在阿里国际站吗？",
+      "a": "可以，上传前按平台现行规则调整尺寸和文字多少。"
+    },
+    {
+      "q": "能只改其中几张吗？",
+      "a": "可以，在同一对话里提出，只重做受影响的几张。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

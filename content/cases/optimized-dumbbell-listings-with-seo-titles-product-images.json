@@ -1,0 +1,226 @@
+{
+  "slug": "optimized-dumbbell-listings-with-seo-titles-product-images",
+  "stage": "listing",
+  "source_url": "https://www.accio.com/wow/usecase-optimized-dumbbell-listings-with-seo-titles-product-images.html",
+  "share_url": "https://www.accio.com/work/share/GyB2nozUmdY8",
+  "updated": "2026-12-03",
+  "prompt_count": 8,
+  "title": "4 类哑铃写好英文 SEO 标题，再出 6 张实拍感商品图",
+  "summary": "一位国际站卖家有包胶、骨头形、铸铁可调、电镀等多款哑铃，中文标题吸引不了海外买家，拿到英文标题和 6 张图。",
+  "role": "贸易公司",
+  "industry": "运动户外",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "个英文商品标题"
+    },
+    {
+      "value": "6",
+      "label": "张详情图和模特图"
+    },
+    {
+      "value": "92",
+      "label": "个字符的最长标题"
+    },
+    {
+      "value": "4",
+      "label": "种标题关键词打法"
+    }
+  ],
+  "background": "这位国际站卖家做多条哑铃产品线：包胶哑铃、骨头形哑铃、铸铁可调哑铃和电镀哑铃。原来的商品名是中文，海外买家搜不到也看不懂，也没有专业的详情图。他想提高点击率和搜索曝光。",
+  "before": [
+    "商品标题是中文，吸引不了国际站上的海外买家。",
+    "标题太笼统，缺少 SEO 关键词，搜索排不上去。",
+    "没有专业产品图可以放进详情页。"
+  ],
+  "after": [
+    "写英文标题，把核心关键词放在前 40 个字符里，抢最高搜索权重。",
+    "标题按“核心词＋属性＋场景词＋近义词”来组织，覆盖买家不同的搜法。",
+    "生成 6 张逼真的商品图，包括细节特写和模特使用场景，可直接用在详情页。"
+  ],
+  "steps": [
+    {
+      "prompt": "多功能哑铃、包胶哑铃、居家健身、骨头哑铃，帮我写个商品名，要点击高、有吸引力。",
+      "result": "给出一个 92 个字符的优化标题，以“Neoprene Dumbbells Set”打头，另外 4 个备选标题分别针对不同细分人群：颜色规格、带架套装、女士瑜伽、多功能。",
+      "table": {
+        "head": [
+          "方向",
+          "标题",
+          "字符数"
+        ],
+        "rows": [
+          [
+            "颜色和规格",
+            "Neoprene Dumbbells 1-10kg Color Coated Hand Weights Home Gym Fitness Dumbbell Set",
+            "81"
+          ],
+          [
+            "带架套装",
+            "Neoprene Dumbbell Set with Rack Home Gym Fitness Coated Hand Weights Multi Function",
+            "83"
+          ],
+          [
+            "女士瑜伽",
+            "Neoprene Dumbbells for Women Yoga Pilates Home Gym Fitness Light Hand Weights Set",
+            "81"
+          ],
+          [
+            "多功能",
+            "Multi Function Neoprene Coated Dumbbell Home Gym Fitness Hand Weights Set 1-20kg",
+            "80"
+          ]
+        ]
+      }
+    },
+    {
+      "prompt": "帮我写一个点击高、有吸引力的商品名，只要一个结果。",
+      "result": "给出唯一的定稿标题：Neoprene Dumbbells Set Home Gym Fitness Dumbbell Non Slip Coated Hand Weights Multi Function（92 个字符），权重最高的关键词放在前 40 个字符里。",
+      "table": null
+    },
+    {
+      "prompt": "标题里要写清楚是骨头形哑铃。",
+      "result": "把“Bone Shape”作为区分属性加进标题：Bone Shape Neoprene Dumbbells Set Home Gym Fitness Multi Function Coated Hand Weights（85 个字符）。",
+      "table": null
+    },
+    {
+      "prompt": "多功能可调节重量哑铃杠铃片 10 公斤、15 公斤、20 公斤、30 公斤、40 公斤、50 公斤铸铁哑铃套装带箱，翻译成英文。",
+      "result": "译成：Multi Function Adjustable Dumbbell Barbell Plates Set 10kg 15kg 20kg 30kg 40kg 50kg Cast Iron Dumbbell with Box，所有重量规格都保留了。",
+      "table": null
+    },
+    {
+      "prompt": "多功能可调节镀铬镀银电镀哑铃，居家健身便携铁制力量训练器材，翻译成英文。",
+      "result": "译成：Multi Function Adjustable Chrome Silver Plated Dumbbell Home Gym Portable Iron Strength Training Equipment。",
+      "table": null
+    },
+    {
+      "prompt": "帮我给这个商品生成 6 张详情图，可以有模特手拿的图，要真实。",
+      "result": "生成 6 张图：4 张细节图（带 5KG 钢印的杠铃片特写、螺纹杆和星形螺母、整套平铺、组装好的一对哑铃）和 2 张模特图（男士在家做弯举、组装演示）。同时提醒第 3、4 张的星形螺母形状和钢印深度和实物略有出入。",
+      "table": {
+        "head": [
+          "序号",
+          "类型",
+          "用途"
+        ],
+        "rows": [
+          [
+            "1",
+            "细节",
+            "材质卖点（电镀、钢印、拉丝面）"
+          ],
+          [
+            "2",
+            "细节",
+            "锁紧结构，防松卖点"
+          ],
+          [
+            "3",
+            "细节",
+            "白底主图，配件清单"
+          ],
+          [
+            "4",
+            "细节",
+            "组装好的成品，带真实阴影"
+          ],
+          [
+            "5",
+            "模特",
+            "首图，场景开头"
+          ],
+          [
+            "6",
+            "模特",
+            "快速组装卖点"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "一套完整的发品资料：5 个英文 SEO 标题，覆盖包胶、骨头形、铸铁可调和电镀哑铃，高权重关键词都放在前 40 个字符；另有 6 张 AI 商品图，4 张细节图展示材质、锁紧结构、配件和组装效果，2 张模特使用图可做首图和详情页卖点图。",
+  "images": [
+    {
+      "src": "https://sc04.alicdn.com/kf/H2f81230a17614a2abc650cc69b75e2c6e.png",
+      "alt": "模特在家庭健身房做哑铃弯举"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/H9eb581c6093847d38e08c7eaa3409e237.png",
+      "alt": "杠铃片细节：5KG 钢印和拉丝表面"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/H7eedf2e5395a41939b68ee8b401a76dfH.png",
+      "alt": "螺纹杆和星形螺母锁紧结构"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/H1362c2fa34464c44a8331b2bc90cef81e.png",
+      "alt": "整套开箱平铺图"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/Hbab30121819b4817a0ced93498651d78Z.png",
+      "alt": "组装好的一对哑铃，带真实阴影"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/Hf1c994df03034f5eb2fb9906b0bd1a22M.png",
+      "alt": "快速组装演示和整套配件展示"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "核心词放前面",
+      "text": "国际站搜索结果和手机端会截断标题，核心关键词放在前 40 个字符里，买家一定看得到。"
+    },
+    {
+      "title": "近义词扩展",
+      "text": "同时用 Hand Weights、Coated Dumbbell 这类近义说法，能覆盖不同搜法，又不算堆砌。"
+    },
+    {
+      "title": "标题带规格",
+      "text": "写上具体重量范围和属性的标题，比笼统标题点击率高 15% 到 30%。"
+    },
+    {
+      "title": "避开违禁词",
+      "text": "Best、Cheap、Hot Sale、Free Shipping 和未授权品牌名会被平台处罚、降权。"
+    },
+    {
+      "title": "AI 图要核对",
+      "text": "AI 图可能有小出入，比如螺母形状不对，做主图前一定拿实物比对。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "这是我的产品：【中文产品描述】，帮我写一个国际站英文商品名，点击高、有吸引力，核心关键词放在前 40 个字符，只要一个结果。",
+      "note": "准备好产品的中文描述和主要卖点。"
+    },
+    {
+      "prompt": "标题里要写清楚这是【产品特征，如骨头形】，放在前面。",
+      "note": "想好最能和别家区分的那个特点。"
+    },
+    {
+      "prompt": "给这个产品生成【6】张详情图，包括细节特写、整套平铺、组装成品和模特使用图，要真实。",
+      "note": "准备实物照片做参考，出图后核对细节。"
+    }
+  ],
+  "pitfalls": [
+    "第 3、4 张图的星形螺母形状和钢印深度与实物有出入，做主图前要核对或重做。",
+    "标题里别用 Best、Cheap、Hot Sale、Free Shipping 和未授权品牌名，会被平台处罚。"
+  ],
+  "faq": [
+    {
+      "q": "为什么核心词要放在标题前 40 个字符？",
+      "a": "国际站搜索结果和手机端只显示标题前面一部分。核心词放在前面，买家总能看到，搜索权重和点击率都更高。"
+    },
+    {
+      "q": "国际站标题多长合适？",
+      "a": "最多 128 个字符。80 到 92 个字符比较好，关键词覆盖够，手机上也不会被截掉太多。"
+    },
+    {
+      "q": "AI 生成的商品图靠谱吗？",
+      "a": "营造氛围和场景很逼真，但螺母形状、钢印深度这类小细节可能有出入。要和实物核对，最好作为辅助图而不是唯一的参考图。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

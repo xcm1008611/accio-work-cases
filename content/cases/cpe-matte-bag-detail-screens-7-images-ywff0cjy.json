@@ -1,0 +1,139 @@
+{
+  "slug": "cpe-matte-bag-detail-screens-7-images-ywff0cjy",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-cpe-matte-bag-detail-screens-7-images-ywff0cjy.html",
+  "share_url": "https://www.accio.com/work/share/yWff0cJYAgKF",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "CPE 磨砂袋一句话出 7 张 1688 详情页图",
+  "summary": "一位 CPE 磨砂袋卖家要在 1688 和淘宝上架，一句话拿到 7 张含规格、包装和定制说明的详情页图。",
+  "role": "外贸工厂",
+  "industry": "包装印刷",
+  "platforms": [
+    "1688"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "7",
+      "label": "张详情页图"
+    },
+    {
+      "value": "1",
+      "label": "轮对话"
+    },
+    {
+      "value": "2",
+      "label": "个销售渠道通用"
+    }
+  ],
+  "background": "这位卖家做 CPE 磨砂袋，要在 1688 和淘宝上架。他要一套详情页，要求突出卖点并标出尺寸和规格。",
+  "before": [
+    "详情页每一屏都要拍摄、排版，一张张做。",
+    "包装袋规格多、可定制，图上不讲清楚买家就会反复来问。",
+    "两个平台的版式要分别重做。"
+  ],
+  "after": [
+    "一句话拿到 7 张详情页图。",
+    "详情长图、细节、主图、材质、规格、包装和定制说明一次配齐。",
+    "同一套风格在 1688 和淘宝通用。"
+  ],
+  "steps": [
+    {
+      "prompt": "给这款 CPE 磨砂袋做详情页图，用在 1688 和淘宝。要实用：突出卖点，标出尺寸和规格。",
+      "result": "一次出了 7 张：详情长图、细节图、主图、材质图、规格图、包装图和定制说明图，风格统一。",
+      "table": {
+        "head": [
+          "序号",
+          "图片用途"
+        ],
+        "rows": [
+          [
+            "1",
+            "详情长图"
+          ],
+          [
+            "2",
+            "细节图"
+          ],
+          [
+            "3",
+            "主图"
+          ],
+          [
+            "4",
+            "材质图"
+          ],
+          [
+            "5",
+            "规格图"
+          ],
+          [
+            "6",
+            "包装图、定制说明图"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "一轮共 7 张 PNG 详情页图，覆盖规格、材质、包装和定制说明，可用于 1688 和淘宝详情页。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/A3bb008046cfb493493af978795c97109J.png",
+      "alt": "CPE 磨砂袋图 1：详情长图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A8be3addb6fc84249885d92722aa11e3dO.png",
+      "alt": "CPE 磨砂袋图 2：细节图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A0f80dbbb540d4e8b81cfeaa2ae5e6a33B.png",
+      "alt": "CPE 磨砂袋图 3：主图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Af3395c63c32e4c42a19c023101091dfbf.png",
+      "alt": "CPE 磨砂袋图 4：材质图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A4d04c38c3bf74ba280fec87c6f4d637aC.png",
+      "alt": "CPE 磨砂袋图 5：规格图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Af5ec037feee746708092958e4185308ff.png",
+      "alt": "CPE 磨砂袋图 6：包装图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "先说限制再说风格",
+      "text": "开头写明“突出卖点”，比任何风格形容词都更有用。"
+    },
+    {
+      "title": "定制信息放进图",
+      "text": "包装类产品把规格和定制说明做成单独一屏，买家少问很多。"
+    },
+    {
+      "title": "卖点要能核实",
+      "text": "图上只写尺寸、材质、包装这类能核实的信息，不编等级或性能。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "给【产品名称】做一套【1688/淘宝】详情页图，包括详情长图、细节、主图、材质、规格、包装和定制说明，突出【卖点】，标出【尺寸和规格】。",
+      "note": "准备产品参考图、规格表和可定制的项目。"
+    }
+  ],
+  "pitfalls": [],
+  "faq": [
+    {
+      "q": "这些图能直接用在 1688 和淘宝吗？",
+      "a": "可以，上传前按各平台现行规则调整尺寸和文字多少。"
+    },
+    {
+      "q": "能只改其中几张吗？",
+      "a": "可以，在同一对话里提出，只重做受影响的几张。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

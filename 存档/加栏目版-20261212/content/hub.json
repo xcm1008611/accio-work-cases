@@ -1,0 +1,766 @@
+{
+ "courses": {
+  "source": "https://www.accio-ai.com/work/tutorial",
+  "groups": [
+   {
+    "id": "start",
+    "name": "快速入门",
+    "desc": "5 分钟了解 Accio Work 是什么，装好客户端，发起第一个任务，再用手机跟进进度。",
+    "sections": [
+     {
+      "name": "",
+      "videos": [
+       {
+        "title": "5 分钟了解 Accio Work",
+        "time": "05:01"
+       },
+       {
+        "title": "下载并安装 Accio Work",
+        "time": "02:08"
+       },
+       {
+        "title": "发起你的第一个任务",
+        "time": "01:25"
+       },
+       {
+        "title": "认识 Accio Work 手机端",
+        "time": "01:52"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "features",
+    "name": "功能教程",
+    "desc": "掌握智能体、插件、定时任务、知识库和消息渠道，让 Accio 按你的节奏自动跑起来。",
+    "sections": [
+     {
+      "name": "智能体",
+      "desc": "创建属于你的智能体，把常用任务固化成专属工作流。",
+      "videos": [
+       {
+        "title": "创建一个智能体",
+        "time": "02:14"
+       }
+      ]
+     },
+     {
+      "name": "插件",
+      "desc": "认识插件、技能与应用授权，安装并使用插件。",
+      "videos": [
+       {
+        "title": "认识插件、技能与应用授权",
+        "time": "01:38"
+       },
+       {
+        "title": "安装并使用插件",
+        "time": "01:34"
+       }
+      ]
+     },
+     {
+      "name": "定时任务",
+      "desc": "设定时间表，任务到点自动执行，不用守在电脑前。",
+      "videos": [
+       {
+        "title": "创建定时任务",
+        "time": "01:50"
+       }
+      ]
+     },
+     {
+      "name": "知识库",
+      "desc": "把商品资料和经营数据交给 AI，让回答更懂你的生意。",
+      "videos": [
+       {
+        "title": "使用个人与企业知识库",
+        "time": "03:04"
+       }
+      ]
+     },
+     {
+      "name": "消息渠道",
+      "desc": "绑定钉钉、飞书、微信、企微，任务结果自动推送。",
+      "videos": [
+       {
+        "title": "绑定消息渠道",
+        "time": "03:24"
+       },
+       {
+        "title": "配置钉钉消息渠道",
+        "time": "02:09"
+       },
+       {
+        "title": "配置飞书消息渠道",
+        "time": "01:37"
+       },
+       {
+        "title": "配置微信消息渠道",
+        "time": "01:19"
+       },
+       {
+        "title": "配置企业微信消息渠道",
+        "time": "01:12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "business",
+    "name": "生意实战",
+    "desc": "按你的生意挑教程，跟着真实场景做一遍。",
+    "sections": [
+     {
+      "name": "国际站生意助手",
+      "stage": "listing",
+      "desc": "快速发品、旺铺装修、RFQ 商机、广告投放，覆盖国际站经营全链路。",
+      "videos": [
+       {
+        "title": "认识国际站生意助手",
+        "time": "01:13"
+       },
+       {
+        "title": "国际站快速发品",
+        "time": "00:44"
+       },
+       {
+        "title": "批量编辑与优化国际站商品",
+        "time": "00:40"
+       },
+       {
+        "title": "创意工坊：生成商品图片与视频",
+        "time": "00:54"
+       },
+       {
+        "title": "装修国际站旺铺",
+        "time": "00:52"
+       },
+       {
+        "title": "查看国际站经营分析看板",
+        "time": "00:40"
+       },
+       {
+        "title": "制定国际站广告投放方案",
+        "time": "01:01"
+       },
+       {
+        "title": "国际站客户沟通与跟进",
+        "time": "00:55"
+       },
+       {
+        "title": "搜索 RFQ 商机与定时巡检",
+        "time": "00:33"
+       }
+      ]
+     },
+     {
+      "name": "设计专家",
+      "stage": "visual",
+      "desc": "图片和视频素材设计：图像生成、视频创作与视觉内容编辑。",
+      "videos": [
+       {
+        "title": "用 AI 生成图片与视频",
+        "time": "01:51"
+       },
+       {
+        "title": "智能模版"
+       },
+       {
+        "title": "图片二改"
+       },
+       {
+        "title": "专业生图"
+       },
+       {
+        "title": "效果评测"
+       }
+      ]
+     },
+     {
+      "name": "谈单专家",
+      "stage": "inquiry",
+      "desc": "自动接待（仅限国际站）、客户背调、回复建议与话术、流失客户挽回、接待分析。",
+      "videos": [
+       {
+        "title": "自动接待"
+       },
+       {
+        "title": "客户背调"
+       },
+       {
+        "title": "回复建议和话术"
+       },
+       {
+        "title": "流失客户挽回"
+       },
+       {
+        "title": "接待分析"
+       }
+      ]
+     },
+     {
+      "name": "1688 生意助手",
+      "stage": "supply",
+      "desc": "店铺绑定诊断、选品开款、商品发布、AI 业务员、广告诊断、多店管理。",
+      "videos": [
+       {
+        "title": "认识 1688 插件",
+        "time": "01:40"
+       },
+       {
+        "title": "1688 选品与开款",
+        "time": "01:02"
+       },
+       {
+        "title": "1688 商品发布与优化",
+        "time": "01:05"
+       },
+       {
+        "title": "1688 AI 业务员与客户运营",
+        "time": "01:06"
+       },
+       {
+        "title": "1688 广告诊断",
+        "time": "00:40"
+       },
+       {
+        "title": "1688 多店管理",
+        "time": "00:52"
+       }
+      ]
+     },
+     {
+      "name": "电商管家",
+      "stage": "ops",
+      "desc": "服务淘宝、天猫、京东、1688、抖店、拼多多卖家：多平台发品、经营数据分析、竞品调研、接待分析与评价管理。",
+      "videos": [
+       {
+        "title": "认识电商管家",
+        "time": "01:46"
+       },
+       {
+        "title": "电商管家使用前准备",
+        "time": "03:31"
+       },
+       {
+        "title": "跟着电商管家完成发品",
+        "time": "05:15"
+       },
+       {
+        "title": "向多个平台发布商品",
+        "time": "01:20"
+       },
+       {
+        "title": "查看多平台经营看板",
+        "time": "00:27"
+       },
+       {
+        "title": "分析广告转化效果",
+        "time": "00:29"
+       },
+       {
+        "title": "找出用户转化卡点",
+        "time": "00:29"
+       },
+       {
+        "title": "生成竞品分析报告",
+        "time": "00:32"
+       }
+      ]
+     },
+     {
+      "name": "建站专家",
+      "stage": "growth",
+      "desc": "和 AI 对话搭出可上线的网站，支持自动更新、线索收集、预约通知、数据库连接、自定义域名。",
+      "videos": [
+       {
+        "title": "用 AI 搭建并上线网站",
+        "time": "01:50"
+       }
+      ]
+     },
+     {
+      "name": "Shopify 店长",
+      "stage": "growth",
+      "desc": "Shopify 开店与店铺经营自动化。",
+      "videos": [
+       {
+        "title": "Shopify 开店入门",
+        "time": "02:51"
+       }
+      ]
+     },
+     {
+      "name": "OKKI 插件",
+      "stage": "inquiry",
+      "desc": "打通 OKKI Shops、AiReach 与 CRM，客户管理更省心。",
+      "videos": [
+       {
+        "title": "认识 OKKI 插件：Shops、AiReach 与 CRM",
+        "time": "01:09"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "team",
+    "name": "企业协作",
+    "desc": "带团队一起用：了解企业版、管理成员与店铺、共享智能体和技能、使用企业知识库。",
+    "sections": [
+     {
+      "name": "了解企业版",
+      "desc": "把个人的 AI 能力沉淀成可继承、可进化的企业资产。",
+      "videos": [
+       {
+        "title": "认识 Accio Work 企业版",
+        "time": "01:52"
+       }
+      ]
+     },
+     {
+      "name": "成员与店铺",
+      "desc": "子账号与角色管理，支持国际站多店铺绑定。",
+      "videos": [
+       {
+        "title": "添加与移除企业成员",
+        "time": "00:46"
+       },
+       {
+        "title": "绑定国际站多店铺",
+        "time": "01:02"
+       }
+      ]
+     },
+     {
+      "name": "团队资源共享",
+      "desc": "智能体、技能、企业知识库团队共享，高手经验全员复用。",
+      "videos": [
+       {
+        "title": "向团队共享智能体",
+        "time": "00:46"
+       },
+       {
+        "title": "向团队共享技能",
+        "time": "00:34"
+       },
+       {
+        "title": "使用企业知识库",
+        "time": "02:25"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "docs": {
+  "base": "https://www.accio-ai.com/work/doc?slug=",
+  "home": "https://www.accio-ai.com/work/doc",
+  "groups": [
+   {
+    "name": "入门与账号",
+    "items": [
+     {
+      "title": "了解 Accio Work",
+      "slug": "help-about",
+      "desc": "它是什么、能做什么"
+     },
+     {
+      "title": "安装与更新",
+      "slug": "help-install",
+      "desc": "下载、安装和升级客户端"
+     },
+     {
+      "title": "登录与账号问题",
+      "slug": "help-login",
+      "desc": "登录不上、换账号怎么办"
+     },
+     {
+      "title": "积分与额度",
+      "slug": "help-credits",
+      "desc": "积分怎么算、额度怎么看"
+     },
+     {
+      "title": "积分退还与建议",
+      "slug": "help-credit-refund",
+      "desc": "任务没做好，积分怎么退"
+     },
+     {
+      "title": "付费与订阅",
+      "slug": "help-billing",
+      "desc": "套餐、开通和续费"
+     }
+    ]
+   },
+   {
+    "name": "核心功能",
+    "items": [
+     {
+      "title": "发起第一个任务",
+      "slug": "help-start-task",
+      "desc": "从一句话需求到拿到结果"
+     },
+     {
+      "title": "专家",
+      "slug": "help-agents",
+      "desc": "选专家、建自己的专家"
+     },
+     {
+      "title": "插件",
+      "slug": "help-plugins",
+      "desc": "连上店铺和常用平台"
+     },
+     {
+      "title": "技能",
+      "slug": "help-skills",
+      "desc": "给专家加上专门的本事"
+     },
+     {
+      "title": "定时任务",
+      "slug": "help-scheduled-tasks",
+      "desc": "到点自动跑，不用守着"
+     },
+     {
+      "title": "消息渠道",
+      "slug": "help-channels",
+      "desc": "钉钉、飞书、微信里收结果"
+     },
+     {
+      "title": "知识库",
+      "slug": "help-knowledge-base",
+      "desc": "把资料交给 AI，回答更贴合你的生意"
+     }
+    ]
+   },
+   {
+    "name": "官方专家",
+    "items": [
+     {
+      "title": "专家介绍",
+      "slug": "help-experts-overview",
+      "desc": "有哪些官方专家，各管什么"
+     },
+     {
+      "title": "国际站生意助手",
+      "slug": "help-alibaba-business-assistant",
+      "desc": "国际站发品、装修、商机、广告"
+     },
+     {
+      "title": "1688 生意助手",
+      "slug": "help-1688-business-assistant",
+      "desc": "1688 选品、发布、客户运营"
+     },
+     {
+      "title": "电商管家",
+      "slug": "help-ecommerce-manager",
+      "desc": "淘宝、天猫、京东、抖店、拼多多经营"
+     },
+     {
+      "title": "设计专家",
+      "slug": "help-design-expert",
+      "desc": "主图、详情图和视频"
+     },
+     {
+      "title": "Accio 采购专家",
+      "slug": "help-procurement-expert",
+      "desc": "找货、比价、验商、算利润"
+     },
+     {
+      "title": "组建专家团",
+      "slug": "help-expert-team",
+      "desc": "多位专家分工做一件事"
+     }
+    ]
+   },
+   {
+    "name": "团队与企业",
+    "items": [
+     {
+      "title": "套餐及积分",
+      "slug": "help-workspace-overview",
+      "desc": "团队空间的套餐和积分"
+     },
+     {
+      "title": "加入团队空间",
+      "slug": "help-create-team",
+      "desc": "建团队、邀请成员"
+     },
+     {
+      "title": "团队角色介绍和管理",
+      "slug": "help-role-management",
+      "desc": "谁能看、谁能改"
+     },
+     {
+      "title": "企业资产管理",
+      "slug": "help-team-assets",
+      "desc": "共享专家、技能和店铺"
+     },
+     {
+      "title": "企业记忆",
+      "slug": "help-enterprise-memory",
+      "desc": "让团队的经验留下来"
+     }
+    ]
+   },
+   {
+    "name": "进阶指南",
+    "items": [
+     {
+      "title": "快速入门指南",
+      "slug": "quickstart",
+      "desc": "第一次用，从这里开始"
+     },
+     {
+      "title": "Agent 能力与工具",
+      "slug": "agent-tools-guide",
+      "desc": "读文件、跑命令、控制浏览器"
+     },
+     {
+      "title": "自动化",
+      "slug": "automations-guide",
+      "desc": "定时任务的完整说明"
+     },
+     {
+      "title": "消息渠道指南",
+      "slug": "channels-guide",
+      "desc": "各渠道的接入步骤"
+     },
+     {
+      "title": "技能管理",
+      "slug": "skills-guide",
+      "desc": "安装技能、自己做技能"
+     },
+     {
+      "title": "Agent 群聊",
+      "slug": "agent-team-guide",
+      "desc": "多个专家在一个群里协作"
+     },
+     {
+      "title": "更新日志",
+      "slug": "changelog",
+      "desc": "每个版本改了什么"
+     }
+    ]
+   }
+  ]
+ },
+ "news": {
+  "changelog": "https://www.accio-ai.com/work/doc?slug=changelog",
+  "updates": [
+   {
+    "version": "0.42.0",
+    "date": "2026-12-09",
+    "summary": "两大亮点：知识库「询问 Accio」、全面升级的定时任务。另有一个账号挂多家店、钉钉回编号多选、以图找品按相似度排、发品推荐问法、1688 卖家经营规划、插件市场推荐位，Windows 也能翻采购历史。",
+    "tags": [
+     "知识库",
+     "定时任务"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0420-20261209"
+   },
+   {
+    "version": "0.41.0",
+    "date": "2026-12-02",
+    "summary": "全新定时任务模板、知识库批量操作与更直观的会话过程，新增任务后台执行、团队站点继续编辑与更多电商平台连接。",
+    "tags": [
+     "定时任务",
+     "知识库",
+     "对话体验"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0410-20261202"
+   },
+   {
+    "version": "0.40.0",
+    "date": "2026-11-25",
+    "summary": "采购专家专属采购偏好和设计专家图片智能画布，新增网页导出图片、淘宝天猫授权升级、智能接待与店铺全景入口。",
+    "tags": [
+     "采购专家",
+     "设计专家"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0400-20261125"
+   },
+   {
+    "version": "0.39.0",
+    "date": "2026-11-11",
+    "summary": "电商管家绑店送积分与多平台多店铺数据看板，新增右侧工作区多标签、网页内容直接编辑、定时任务专家团协作与 Gmail 多账号绑定。",
+    "tags": [
+     "电商管家"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0390-20261111"
+   },
+   {
+    "version": "0.38.0",
+    "date": "2026-11-04",
+    "summary": "采购专家首页全新升级与专家云端同步，新增新手教学视频、钉钉文档接入与知识库文件夹上传。",
+    "tags": [
+     "基础体验",
+     "采购专家"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0380-20261104"
+   },
+   {
+    "version": "0.37.0",
+    "date": "2026-10-29",
+    "summary": "重点提升长任务稳定性、任务执行效率与多店铺操作体验，修复店铺授权、文件处理和任务结果等问题。",
+    "tags": [
+     "稳定性"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0370-20261029"
+   },
+   {
+    "version": "0.36.2",
+    "date": "2026-10-25",
+    "summary": "采购专家 Auto 模型免费使用、快速文字搜索和卡片快捷操作，完善商品对比、询盘与供应商验真体验。",
+    "tags": [
+     "采购专家"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0362-20261025"
+   },
+   {
+    "version": "0.36.0",
+    "date": "2026-10-22",
+    "summary": "1688 货源接入和设计智能模板，新增专属专家创建、飞书文档同步与经营看板。",
+    "tags": [
+     "采购专家",
+     "设计专家"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=changelog#0360-20261022"
+   }
+  ],
+  "events": [
+   {
+    "title": "品牌 AI 共建计划：首批 100 家品牌报名",
+    "text": "首批邀请 100 家品牌，共建真实业务场景。",
+    "url": "https://www.accio-ai.com/work/fde",
+    "go": "了解计划"
+   },
+   {
+    "title": "新用户送 7 天试用积分",
+    "text": "第一次用 Accio Work，免费套餐送一次性 7 天试用积分。",
+    "url": "https://www.accio-ai.com/pricing",
+    "go": "看套餐"
+   }
+  ]
+ },
+ "market": {
+  "needs": [
+   {
+    "text": "想进一个新品类，先帮我摸清市场多大、同行卖什么价、哪里有空档",
+    "case": "refrigerated-truck-unit-global-market-research-competitor-analysis"
+   },
+   {
+    "text": "帮我预测欧洲市场接下来哪些 3C 配件会卖爆，排个名",
+    "case": "3c-accessories-trending-product-prediction-for-europe"
+   },
+   {
+    "text": "店里几百个产品标题太乱，想用热搜词批量重写",
+    "case": "556-alibaba-product-titles-optimized-with-hot-keywords"
+   },
+   {
+    "text": "想把 1688 上的货搬到国际站，标题、卖点、主图都转成英文",
+    "case": "1688-product-published-to-alibabacom-draft-in-english"
+   },
+   {
+    "text": "没有摄影棚，想给一款产品做齐主图、详情图和宣传视频",
+    "case": "45l-off-road-fridge-full-alibaba-image-video-design-suite"
+   },
+   {
+    "text": "全店商品只有图没有视频，想照一条样片批量做",
+    "case": "28-product-videos-generated-for-full-alibaba-store"
+   },
+   {
+    "text": "询盘太多回不过来，想自动分级，重点客户先回",
+    "case": "alibaba-leads-sorted-181-inquiries-classified-auto-replied"
+   },
+   {
+    "text": "收到陌生买家询盘，想先查清对方底细再报价",
+    "case": "alibaba-buyer-due-diligence-6-buyers-vetted-via-open-sources"
+   },
+   {
+    "text": "直通车花得多、询盘少，想知道钱浪费在哪、怎么收",
+    "case": "alibaba-ad-spend-optimized-cpc-cut-62-via-tiered-product-strategy"
+   },
+   {
+    "text": "想每天早上自动收到一份店铺日报",
+    "case": "alibaba-store-daily-report-ad-optimization-workflow"
+   },
+   {
+    "text": "想在国际站之外再做一个独立站，从设计到关键词一起弄",
+    "case": "alibaba-store-to-independent-b2b-site-full-strategy-design"
+   },
+   {
+    "text": "想给一批目标客户发开发信，每封都不一样",
+    "case": "203-cold-emails-sent-for-vehicle-export-campaign"
+   },
+   {
+    "text": "想在 1688 找一批货，核对型号、算好定价再上架",
+    "case": "soho-auto-parts-store-built-on-alibaba-with-1688-sourcing"
+   },
+   {
+    "text": "手上有二十多家供应商，想背调打分，挑出最靠谱的几家",
+    "case": "22-suppliers-screened-top-picks-for-alibaba-store"
+   }
+  ]
+ },
+ "partners": {
+  "fde": {
+   "title": "品牌 AI 共建计划",
+   "text": "首批邀请 100 家品牌，和 Accio 一起把 AI 用进真实业务场景。",
+   "stats": [
+    [
+     "10 万家",
+     "已服务国内活跃电商企业"
+    ],
+    [
+     "100 家",
+     "首批共建品牌名额"
+    ]
+   ],
+   "apply": "https://survey.alibaba.com/apps/zhiliao/9Yzeo_T-I",
+   "more": "https://www.accio-ai.com/work/fde"
+  },
+  "ways": [
+   {
+    "title": "案例共建",
+    "who": "用得好的商家",
+    "text": "把你用 Accio Work 做成的事写成案例，放进案例库，让同行看到。",
+    "get": [
+     "案例署名和店铺曝光",
+     "优先进入首页精选"
+    ]
+   },
+   {
+    "title": "服务商入驻",
+    "who": "代运营、设计、建站团队",
+    "text": "在需求市场接商家的需求，用 Accio Work 交付。",
+    "get": [
+     "需求市场的接单资格",
+     "服务商主页"
+    ]
+   },
+   {
+    "title": "课程和内容合作",
+    "who": "讲师、行业博主、培训机构",
+    "text": "一起做面向国际站商家的实战课和直播，收进课程中心。",
+    "get": [
+     "课程中心署名",
+     "联合推广"
+    ]
+   },
+   {
+    "title": "企业团队接入",
+    "who": "多人团队、多店铺的公司",
+    "text": "用企业版带团队一起用：成员和店铺统一管，专家、技能、知识库全员共享。",
+    "get": [
+     "成员与角色管理",
+     "企业知识库和企业记忆"
+    ],
+    "url": "https://www.accio-ai.com/work/doc?slug=help-workspace-overview",
+    "go": "看企业版说明"
+   }
+  ],
+  "contact": "https://www.accio-ai.com/alibot/work-home?language=zh"
+ }
+}

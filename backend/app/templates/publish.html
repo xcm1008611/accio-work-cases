@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}发布{% endblock %}
+{% block main %}
+<div class="bar">
+  <h1>发布</h1>
+  {% if ok %}<span class="msg" role="status">已发布到网站</span>{% endif %}
+  <form method="post" action="/admin/publish" class="acts">
+    <input type="hidden" name="csrf" value="{{ me.csrf }}">
+    {% if has_preview %}<a class="btn lite" href="/admin/preview/index.html" target="_blank" rel="noopener">打开上次的预览</a>{% endif %}
+    <button class="btn lite" name="act" value="preview">生成预览</button>
+    <button class="btn" name="act" value="publish"{% if problems %} disabled{% endif %}>发布到网站</button>
+  </form>
+</div>
+{% if error %}<div class="card bad-box" role="alert"><h2>没发布成，网站还是原来的样子</h2><pre>{{ error }}</pre></div>{% endif %}
+{% if problems %}<div class="card bad-box" role="alert"><h2>先改好这些才能发布</h2><ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul></div>{% endif %}
+{% if rows %}
+<div class="card table">
+<table>
+  <thead><tr><th>还没发布的改动</th><th>类型</th><th>谁改的</th><th>时间</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr><td class="main"><a href="/admin/content/{{ r.type }}/{{ r.id }}">{{ r.title }}</a></td><td>{{ TYPE_NAME[r.type] }}{% if r.status == 'off' %} · 下线{% endif %}</td><td>{{ r.by_name or r.by_user or '导入' }}</td><td class="when">{{ r.updated_at|t }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p class="empty">没有待发布的改动</p>
+{% endif %}
+{% if history %}
+<h2 class="sub">发布记录</h2>
+<div class="card table">
+<table>
+  <tbody>
+  {% for h in history %}
+  <tr><td class="when">{{ h.at|t }}</td><td>{{ h.admin_name or '—' }}</td><td><span class="st {{ 'done' if h.ok else 'bad' }}">{{ ('导入' if h.kind == 'import' else '发布') ~ ('成功' if h.ok else '失败') }}</span></td><td class="log">{{ h.log.splitlines()[0] if h.log else '' }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% endblock %}

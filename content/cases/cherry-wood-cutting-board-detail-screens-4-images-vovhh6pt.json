@@ -1,0 +1,127 @@
+{
+  "slug": "cherry-wood-cutting-board-detail-screens-4-images-vovhh6pt",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-cherry-wood-cutting-board-detail-screens-4-images-vovhh6pt.html",
+  "share_url": "https://www.accio.com/work/share/vovhh6PtOEoz",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "樱桃木砧板一张实拍图出 4 张详情页图",
+  "summary": "一位樱桃木砧板卖家只有 1 张实拍图，一句话拿到 4 张详情页图，可用在 1688、天猫、拼多多和京东。",
+  "role": "外贸工厂",
+  "industry": "家居家具",
+  "platforms": [
+    "1688"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "4",
+      "label": "张详情页图"
+    },
+    {
+      "value": "1",
+      "label": "张实拍图作参考"
+    },
+    {
+      "value": "4",
+      "label": "个销售渠道通用"
+    }
+  ],
+  "background": "这位卖家做樱桃木砧板，要在 1688、天猫、拼多多和京东上架。他手上只有 1 张实拍图，要求详情页突出卖点并标出尺寸和规格。",
+  "before": [
+    "详情页每一屏都要拍摄、修图，一张张做。",
+    "每个平台的版式要分别重做。",
+    "木纹颜色容易在生成图里走样。"
+  ],
+  "after": [
+    "一句话拿到 4 张详情页图：主图、细节、场景和材质。",
+    "一套风格在 1688、天猫、拼多多、京东通用。",
+    "以 1 张实拍图为参考，砧板比例和木色保持一致。"
+  ],
+  "steps": [
+    {
+      "prompt": "用我上传的这张实拍图，给樱桃木砧板做详情页图，用在 1688、天猫、拼多多和京东。要实用：突出卖点，标出尺寸和规格。",
+      "result": "一次出了 4 张：主图、细节图、使用场景图和材质图，风格统一。",
+      "table": {
+        "head": [
+          "序号",
+          "图片用途"
+        ],
+        "rows": [
+          [
+            "1",
+            "主图"
+          ],
+          [
+            "2",
+            "细节图"
+          ],
+          [
+            "3",
+            "使用场景图"
+          ],
+          [
+            "4",
+            "材质图"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "一轮共 4 张 PNG 详情页图，以 1 张实拍图为参考，四个平台通用。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/H126cceb2dca64e16b1638a89eb221a7eX.jpg",
+      "alt": "卖家上传的实拍图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A6ef81efaa54d4abbaa0197ea4993549ex.png",
+      "alt": "樱桃木砧板图 1：主图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A14fefd9544d440c0977bdbc65f69fa9dP.png",
+      "alt": "樱桃木砧板图 2：细节图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ad7906c6dea044363baf3c4c8c4d44b3by.png",
+      "alt": "樱桃木砧板图 3：使用场景图"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ab7ee0646137941f1aef2bf1a55fef4f2r.png",
+      "alt": "樱桃木砧板图 4：材质图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "主图详情分开要",
+      "text": "主图和详情图回答买家不同的问题，可以在同一个对话里一起要。"
+    },
+    {
+      "title": "卖点要能核实",
+      "text": "图上只写尺寸、材质、包装这类能核实的信息，不编等级或产地。"
+    },
+    {
+      "title": "发布前对照实物",
+      "text": "上架前拿样品对照木色和比例，再按各平台规则调整。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "用我上传的实拍图，给【产品名称】做详情页图，用在【1688/天猫/拼多多/京东】，包括主图、细节、使用场景和材质图，突出【卖点】，标出【尺寸和规格】。",
+      "note": "准备一张清楚的实拍图和准确尺寸。"
+    }
+  ],
+  "pitfalls": [],
+  "faq": [
+    {
+      "q": "这些图能直接用在各个平台吗？",
+      "a": "可以，上传前按各平台现行规则调整尺寸和文字多少。"
+    },
+    {
+      "q": "木纹颜色会和实物一致吗？",
+      "a": "图以你的实拍图为参考，但颜色和光线仍可能有偏差，发布前请对照实物检查。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

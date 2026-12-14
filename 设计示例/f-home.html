@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>示例己 首页</title><link rel="icon" href="favicon.svg"><style>
+*,::before,::after{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+:root{--num:"DIN Alternate","Bahnschrift","Helvetica Neue","Arial Narrow",Arial,sans-serif}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}input{font:inherit;color:inherit;border:0;background:none;outline:0}
+i{font-style:normal}mark{background:none;color:inherit}h1,h2{text-wrap:balance}
+.brand{display:flex;align-items:center;gap:5px;font-size:20px;font-weight:800;letter-spacing:-.02em;flex:none}
+.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top}th,td:not(:last-child){white-space:nowrap}
+:focus-visible{outline:3px solid #06bfa1;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
+
+:root{ /* 便当格：浅灰底、白格子、大圆角；只有三种淡彩色和一格深色，字用最重的黑体 */
+  --bg:#f1f2f4;--ink:#101316;--sub:#626970;--mute:#9aa1a8;--line:#e3e5e9;--mint:#c6f5de;--aqua:#bcf0f2;--blue:#d6e7ff;--dark:#0f1513;--g:#0a9166;--r:28px}
+body{color:var(--ink);background:var(--bg)}
+.w{max-width:1280px;margin:auto;padding-inline:max(16px,3vw)}
+.nav{position:sticky;top:12px;z-index:9;display:flex;align-items:center;gap:4px;width:fit-content;max-width:calc(100% - 32px);margin:12px auto 0;padding:7px 7px 7px 22px;border-radius:99px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);box-shadow:0 0 0 1px rgba(16,19,22,.06),0 16px 32px -20px rgba(16,19,22,.4)}
+.nav .brand{margin-right:14px}.l{padding:7px 14px;border-radius:99px;font-size:15px;color:var(--sub);white-space:nowrap}.l:hover{background:var(--bg);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.lite{background:#fff;color:var(--ink)}.nav .btn{height:40px;margin-left:8px}
+.hero{padding-block:clamp(36px,5vw,68px) clamp(24px,3vw,40px)}
+h1{font-size:clamp(34px,5.4vw,72px);line-height:1.12;font-weight:800;letter-spacing:-.04em}h1 span{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(158px,auto);gap:18px}
+.t{position:relative;display:flex;flex-direction:column;padding:26px;border-radius:var(--r);background:#fff;overflow:hidden}
+a.t{transition:transform .25s,box-shadow .25s}a.t:hover{transform:translateY(-3px);box-shadow:0 26px 44px -30px rgba(16,19,22,.5)}
+.chip{align-self:flex-start;padding:3px 12px;border-radius:99px;background:var(--bg);font-size:13px;font-weight:600;color:var(--sub)}
+.go{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;flex:none}
+/* 主推 */
+.t.feat,.t.shot,.t.photo{padding:0}.feat{grid-column:span 7;grid-row:span 3;min-height:440px;color:#fff}
+.feat>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.feat::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,10,9,.72),rgba(6,10,9,0) 44%,rgba(6,10,9,0) 58%,rgba(6,10,9,.55))}
+.feat .top,.feat .bot{position:relative;z-index:1;padding:28px 30px}.feat .chip{background:rgba(255,255,255,.2);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.feat h2{max-width:14em;margin-top:14px;font-size:clamp(24px,2.7vw,36px);line-height:1.25;font-weight:800;letter-spacing:-.025em}
+.feat .bot{display:flex;align-items:flex-end;gap:16px;margin-top:auto}.feat .go{margin-left:auto;width:52px;height:52px;background:#fff;color:var(--ink)}
+.say{max-width:440px;padding:13px 18px;border-radius:20px 20px 20px 6px;background:rgba(255,255,255,.93);font-size:15px;line-height:1.6;color:var(--ink)}
+/* 数量和搜索 */
+.count{grid-column:span 5;grid-row:span 2;gap:18px;background:var(--dark);color:#fff}
+.count .n{display:flex;align-items:baseline;gap:10px;font-size:20px;font-weight:600;color:rgba(255,255,255,.66)}.count .n b{font:700 clamp(60px,6.6vw,96px)/.95 var(--num);letter-spacing:-.02em;color:#fff}
+.ask{display:flex;align-items:center;gap:10px;height:52px;padding:0 6px 0 18px;border-radius:16px;background:rgba(255,255,255,.1)}.ask input{flex:1;font-size:16px}.ask input::placeholder{color:rgba(255,255,255,.5)}
+.ask button{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(140deg,#8dffc0,#3fe6d2);color:#06100e;flex:none}
+.stg{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.stg a{padding:5px 14px;border-radius:99px;background:rgba(255,255,255,.1);font-size:14px;color:rgba(255,255,255,.88)}.stg a:hover{background:rgba(255,255,255,.2)}
+/* 数字格 */
+.num{justify-content:space-between;gap:10px;padding:22px 24px}.num b{font:700 clamp(36px,3.6vw,52px)/1 var(--num);letter-spacing:-.01em}.num span{font-size:15px;font-weight:600;color:rgba(16,19,22,.72)}
+.num svg{position:absolute;right:20px;top:20px;opacity:.5}.mint{background:linear-gradient(140deg,#cdf7e3,#aeeed5)}.blue{background:linear-gradient(140deg,#deebff,#c3dbff)}.aqua{background:linear-gradient(140deg,#c9f3f4,#aee9ee)}
+.s3{grid-column:span 3}.s2{grid-column:span 2}.s4{grid-column:span 4}.s8{grid-column:span 8}.r2{grid-row:span 2}
+/* 图格 */
+.ph{position:relative;flex:1;min-height:170px}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cap{padding:18px 24px 22px}.cap h3{font-size:17px;line-height:1.45;font-weight:700}.cap small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+/* 对话格 */
+.chat{gap:12px}.me{align-self:flex-end;max-width:92%;padding:12px 16px;border-radius:18px 18px 6px 18px;background:var(--mint);font-size:15px;font-weight:500;line-height:1.6}
+.ai{font-size:15px;line-height:1.7;color:#2e353b}.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.kv b{display:block;font:700 26px/1.1 var(--num)}.kv span{font-size:13px;color:var(--sub)}
+/* 商家格 */
+.story{gap:18px}.story p{font-size:17px;font-weight:500;line-height:1.7}.who{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14px;line-height:1.35;color:var(--sub)}
+.who img{width:52px;height:52px;border-radius:16px;object-fit:cover}.who b{display:block;font-size:16px;color:var(--ink)}
+.guide{flex-direction:row;align-items:center;gap:18px}.guide b{font:700 76px/1 var(--num)}.guide h3{font-size:19px;font-weight:700;line-height:1.35}.guide small{display:block;margin-top:4px;font-size:14px;line-height:1.5;color:rgba(16,19,22,.62)}
+.cta{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding-inline:34px;background:radial-gradient(420px 260px at 0 0,#b6f2ec,transparent 70%),radial-gradient(520px 300px at 100% 100%,#bddcff,transparent 70%),#c8f6de}
+.cta h2{font-size:clamp(22px,2.4vw,30px);line-height:1.3;font-weight:800;letter-spacing:-.02em}.cta p{display:flex;flex-wrap:wrap;gap:10px}
+.sh{margin:clamp(48px,6vw,80px) 4px 22px;font-size:clamp(24px,2.8vw,36px);font-weight:800;letter-spacing:-.03em}
+.ft{display:flex;align-items:center;gap:26px;padding-block:44px 40px;font-size:14px;color:var(--sub)}.ft .brand{margin-right:auto}
+/* 案例页 */
+.c1{grid-auto-rows:auto;margin-top:clamp(24px,3vw,40px)}.title{grid-column:span 7;padding:34px 36px 36px}.photo{grid-column:span 5;grid-row:span 2;min-height:360px}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.crumb{font-size:14px;color:var(--mute)}.title h1{margin-top:14px;font-size:clamp(30px,3.8vw,50px);line-height:1.18;letter-spacing:-.035em}.lead{margin-top:16px;font-size:17px;color:var(--sub)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.acts .lite{background:var(--bg)}
+.stats{grid-column:span 7;flex-direction:row;padding-block:28px}.stats div{flex:1;padding-left:22px;border-left:1px solid var(--line);font-size:14px;color:var(--sub)}.stats div:first-child{padding-left:0;border-left:0}
+.stats b{display:block;font:700 clamp(34px,3.6vw,48px)/1.05 var(--num);color:var(--ink)}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px}.step+.step{margin-top:18px}
+.ask2{align-self:start;position:sticky;top:84px;gap:28px;background:var(--mint)}.step:nth-child(3n+2) .ask2{background:var(--aqua)}.step:nth-child(3n) .ask2{background:var(--blue)}
+.ask2 i{font:700 60px/1 var(--num);color:rgba(16,19,22,.2)}.ask2 p{margin-top:auto;font-size:19px;font-weight:700;line-height:1.55}
+.got p{font-size:16px;line-height:1.8;color:#2b3237}.got img{width:100%;margin-top:18px;border-radius:18px;aspect-ratio:3/2;object-fit:cover}
+.tbl{margin-top:16px}table{font-size:14px}th{padding:8px 14px 8px 0;border-bottom:1px solid #cfd3d8;font-weight:600;color:var(--sub)}td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line)}
+.take{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.take .t{gap:10px;padding:24px 22px}.take h3{font-size:18px;font-weight:700;line-height:1.4}.take p{font-size:14px;line-height:1.7;color:var(--sub)}
+.reps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.rep{gap:18px}.rep p{font-size:16px;line-height:1.75}.rep mark{padding:2px 8px;border-radius:8px;background:var(--mint);font-weight:600}
+.rep button{align-self:flex-start;height:38px;margin-top:auto;padding:0 18px;border-radius:99px;background:var(--bg);font-size:14px;font-weight:600}.rep button:hover{background:#e4e6ea}
+.c1+.sh{margin-top:clamp(40px,5vw,64px)}main>.cta{margin-top:18px;min-height:150px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.feat,.count,.title,.photo,.stats,.s8,.s4{grid-column:span 6}.s3,.s2{grid-column:span 3}.take{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .l{display:none}.r2{grid-row:auto}.ph{min-height:0;aspect-ratio:4/3}.story{gap:22px}.photo{grid-row:auto;aspect-ratio:4/3;min-height:0}.step{grid-template-columns:minmax(0,1fr)}.ask2 p{margin-top:0}.ask2{position:static;gap:14px}.ask2 i{font-size:40px}}
+@media(max-width:600px){.grid{gap:12px}.t{padding:22px;border-radius:24px}.feat{min-height:440px}.feat .top,.feat .bot{padding:22px}.say{display:none}.cap{padding:14px 16px 16px}.cap h3{font-size:15px}.reps,.take{grid-template-columns:minmax(0,1fr);gap:12px}.step,.step+.step{gap:12px;margin-top:12px}
+  .stats{flex-wrap:wrap;gap:18px 0}.stats div{flex:none;width:50%}.stats div:nth-child(odd){padding-left:0;border-left:0}.title{padding:26px 22px}.cta{padding-inline:22px}.guide b{font-size:60px}.ft a:not(.brand){display:none}}
+</style></head><body><nav class="nav"><a class="brand" href="f-home.html"><img src="logo.svg" alt="Accio" width="77" height="22"><b>Work</b></a><a class="l" href="#">实践指南</a><a class="l" href="f-case.html">用户案例</a><a class="l" href="#">新手入门</a><a class="btn" href="#">免费下载</a></nav>
+<main class="w"><header class="hero"><h1>看同行怎么用 Accio Work<br><span>把生意做成。</span></h1></header>
+<div class="grid">
+<a class="t feat" href="f-case.html"><img src="https://sc02.alicdn.com/kf/A694474b3a1ec45b5a63c3b4d09e8bab4t.png_960x960q80.jpg_.webp" alt="45L 车载冰箱改款，出 12 张图和 3 条视频" referrerpolicy="no-referrer"><div class="top"><span class="chip">图片视频 · 汽配</span><h2>45L 车载冰箱改款，出 12 张图和 3 条视频</h2></div>
+<div class="bot"><p class="say">给这款 45L 车载冰箱设计一个户外探险风的新款，出沙漠黄和军绿两个颜色，加木纹盖板、USB 接口和探险风包装，不要照抄原来的外壳。</p><i class="go"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></a>
+<div class="t count"><p class="n"><b>5,994</b>个案例</p>
+<form class="ask" onsubmit="return false"><input placeholder="你想做什么？" aria-label="搜案例"><button aria-label="搜索"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form>
+<p class="stg"><a href="#">选品调研</a><a href="#">发品优化</a><a href="#">图片视频</a><a href="#">询盘客户</a><a href="#">诊断广告</a><a href="#">站外获客</a><a href="#">货源供应</a></p></div>
+<a class="t num blue s3" href="f-case.html"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><b>181 条</b><span>询盘分好级</span></a><a class="t num mint s2" href="f-case.html"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><b>53%</b><span>WhatsApp 回复率</span></a>
+<a class="t shot s4 r2" href="f-case.html"><div class="ph"><img src="https://sc02.alicdn.com/kf/A4595f37ed3804952ac085e08debde0ca2.png_720x720q80.jpg_.webp" alt="12 类石材产品做出 60 多张图，桌腿不再画错" referrerpolicy="no-referrer"></div><div class="cap"><h3>12 类石材产品做出 60 多张图，桌腿不再画错</h3><small>图片视频 · 建材</small></div></a>
+<a class="t chat s4 r2" href="f-case.html"><span class="chip">诊断广告 · 机械设备</span><p class="me">我按分层方案新建了一个智能推广计划，放了 35 个产品，帮我对照方案检查一下有没有放错。</p><p class="ai">计划打 B 级，需要调整：误放了 5 个止损产品，漏了 2 个 T1 高价值产品。改完后产品池定在 36 个。</p>
+<div class="kv"><div><b>−62%</b><span>点击单价</span></div><div><b>+210%</b><span>曝光</span></div><div><b>+158%</b><span>点击</span></div></div></a>
+<a class="t story s4 r2" href="#"><p>新店开业 7 天，从一条看似寻常的 OEM 询盘里识别出政府采购背景，提前解决电池耐用性和合规风险，把 200 万意向单推进到验厂阶段。</p><div class="who"><img src="https://s.alicdn.com/@img/imgextra/i4/O1CN013bfeYbLCN5C1uxcY_!!6000000000664-2-tps-945-945.png_400x400q80.jpg_.webp" alt="王景田" referrerpolicy="no-referrer"><span><b>王景田</b>十年外贸老兵</span></div></a>
+<a class="t guide aqua s4" href="#"><b>7</b><div><h3>篇实践指南</h3><small>选品调研 · 发品优化 · 图片视频 · 询盘客户 · 诊断广告 · 站外获客 · 货源供应</small></div></a>
+<div class="t cta s8"><h2>第一次用？半小时跑通第一个任务</h2><p><a class="btn" href="#">免费下载</a><a class="btn lite" href="#">看新手入门</a></p></div></div>
+<h2 class="sh">再看几个</h2>
+<div class="grid"><a class="t shot s3 r2" href="f-case.html"><div class="ph"><img src="https://sc02.alicdn.com/kf/A9ea48f7ebbe04287a3a7994815e75d73V.png_720x720q80.jpg_.webp" alt="丝带工厂打磨 32 轮，定稿 8 张 2K 店铺首页图" referrerpolicy="no-referrer"></div><div class="cap"><h3>丝带工厂打磨 32 轮，定稿 8 张 2K 店铺首页图</h3><small>图片视频 · 包装印刷</small></div></a><a class="t shot s3 r2" href="f-case.html"><div class="ph"><img src="https://sc02.alicdn.com/kf/A15c022d72648449789df3bf763fe18b55.png_720x720q80.jpg_.webp" alt="1688 选货核码定价，SOHO 上架 60 多款豪车配件" referrerpolicy="no-referrer"></div><div class="cap"><h3>1688 选货核码定价，SOHO 上架 60 多款豪车配件</h3><small>货源供应 · 汽配</small></div></a><a class="t shot s3 r2" href="f-case.html"><div class="ph"><img src="https://sc02.alicdn.com/kf/A0d9ff21bb6494859ae951c80d47716a97.png_720x720q80.jpg_.webp" alt="不打样先出图，做出 4 个主题 15 款刺绣布贴" referrerpolicy="no-referrer"></div><div class="cap"><h3>不打样先出图，做出 4 个主题 15 款刺绣布贴</h3><small>图片视频 · 服装鞋包</small></div></a><a class="t shot s3 r2" href="f-case.html"><div class="ph"><img src="https://sc02.alicdn.com/kf/A10561f33706a458388560f9418bf78a0n.png_720x720q80.jpg_.webp" alt="高端灯具厂用 AI 场景图，搭起面向中东的官网" referrerpolicy="no-referrer"></div><div class="cap"><h3>高端灯具厂用 AI 场景图，搭起面向中东的官网</h3><small>站外获客 · 家居家具</small></div></a></div></main><footer class="ft w"><a class="brand" href="f-home.html"><img src="logo.svg" alt="Accio" width="77" height="22"><b>Work</b></a><a href="#">帮助中心</a><a href="#">智能体市场</a><a href="#">价格</a></footer><script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-copy]');if(!b)return;var t=b.querySelector('span')||b,o=t.dataset.o||(t.dataset.o=t.textContent),s=b.dataset.copy;function done(ok){t.textContent=ok?'已复制':'没复制上';setTimeout(function(){t.textContent=o},1500)}function old(){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();done(ok)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){done(true)},old)}else old()})</script></body></html>

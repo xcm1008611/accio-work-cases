@@ -1,0 +1,190 @@
+{
+  "slug": "optical-lens-product-images-seo-titles-for-alibaba",
+  "stage": "listing",
+  "source_url": "https://www.accio.com/wow/usecase-optical-lens-product-images-seo-titles-for-alibaba.html",
+  "share_url": "https://www.accio.com/work/share/37mRjgGKGiKg",
+  "updated": "2026-12-03",
+  "prompt_count": 9,
+  "title": "平凸透镜修图 5 轮，写出 4 个国际站 SEO 标题",
+  "summary": "一位国际站卖家要上架平凸透镜，产品图杂乱又没有好标题，修了 5 轮图并拿到 4 个不同打法的标题。",
+  "role": "贸易公司",
+  "industry": "其他",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "轮产品图修改"
+    },
+    {
+      "value": "4",
+      "label": "个 SEO 标题备选"
+    },
+    {
+      "value": "118–121",
+      "label": "个字符的标题长度"
+    },
+    {
+      "value": "9",
+      "label": "轮对话完成"
+    }
+  ],
+  "background": "这位国际站卖家准备上架一款平凸光学透镜（plano convex lens）。手上的产品图有促销边框、戴手套的手、镜面反光和偏色，看着不专业。商品也还没有针对海外买家搜索习惯写过标题。",
+  "before": [
+    "产品图里有促销边框、手套、环境反光和颜色不统一，干扰买家看产品。",
+    "商品还没有优化过的标题，搜索排名和流量都没保障。",
+    "改背景色后透镜颜色跟着变，看上去不像真实的透明镜片。"
+  ],
+  "after": [
+    "逐轮修图：去掉边框、反光、手套和线条，统一镜片颜色，同时保持实物的真实感。",
+    "按光学材料的真实透光效果重新调整镜片颜色，不是简单去色。",
+    "生成 4 个 SEO 标题，覆盖关键词变体（PCX、Planoconvex）、功能近义词（聚光镜、放大镜）和应用场景（激光、显微镜、LED 准直）。"
+  ],
+  "steps": [
+    {
+      "prompt": "把“New Arrival”促销边框去掉，换个背景色。",
+      "result": "删掉了促销文字、矩形边框和手绘箭头。背景换成白色到浅灰的无缝渐变，加了一层淡淡的地面阴影，让镜片边缘依然清楚。",
+      "table": null
+    },
+    {
+      "prompt": "把白手套和镜面里所有反光都去掉。",
+      "result": "完整去掉了戴手套的手，并补全深灰背景。镜面里的楼房、窗户、树、电线、天空等反光全部清除，换成平滑的银白反光渐变和一道柔和高光。",
+      "table": null
+    },
+    {
+      "prompt": "灰色背景上镜片不应该发蓝，把颜色改成真实透明亚克力镜片的样子。",
+      "result": "按透明亚克力的透光规律重做镜片：同心环只显示为细细的浅灰折射线，中间曲面只有干净的高光、没有蓝色，白色背景也不带偏色。",
+      "table": null
+    },
+    {
+      "prompt": "去掉手套和反光，但背景保持原样不要动。",
+      "result": "去掉白手套和所有环境反光，原来的深灰背景、镜片大小、居中位置、倾斜角度和边缘厚度都和原图完全一致。",
+      "table": null
+    },
+    {
+      "prompt": "把镜片上的两条线去掉，整个镜面颜色统一。",
+      "result": "清除了两条直线，镜片整体调成接近无色的透明效果。同心环只显示为浅灰亮线，中心和边缘没有色差。",
+      "table": null
+    },
+    {
+      "prompt": "给“plano convex lens”写几个国际站商品标题，覆盖买家常搜的词和热门词。",
+      "result": "按国际站规则写了 4 个标题，长度 118 到 121 个字符。覆盖词根（plano convex、planoconvex、PCX）、功能近义词（聚光镜、放大镜、准直、正透镜）和场景词（激光、显微镜、相机、LED、教学实验室）。",
+      "table": {
+        "head": [
+          "版本",
+          "侧重点",
+          "字符数",
+          "标题"
+        ],
+        "rows": [
+          [
+            "A（推荐）",
+            "SEO 关键词",
+            "121",
+            "Plano Convex Lens PCX Optical Glass Planoconvex Condenser Magnifying Lens for Laser Microscope Camera Spectrometer Sensor"
+          ],
+          [
+            "B",
+            "场景和人群",
+            "120",
+            "Optical PCX Plano Convex Lens for LED Collimating Focusing Image Relay in Microscope Camera Telescope Projector Teaching"
+          ],
+          [
+            "C",
+            "差异化",
+            "118",
+            "Polished Optical Glass Plano Convex Lens Single Spherical Positive Lens Magnifier for Spectrometer Sensor Teaching Lab"
+          ],
+          [
+            "D",
+            "长尾组合",
+            "119",
+            "Plano Convex Lens Planoconvex PCX Condenser Lens Optical Glass Magnifier for Laser Diode LED Collimation Lab Instrument"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "5 张修好的产品图：从去促销边框、换背景，到去手套和反光，再到按真实光学效果统一镜片颜色。另有 4 个“plano convex lens”的国际站标题，分别走广覆盖关键词、场景、差异化和长尾路线，都在 128 字符以内。",
+  "images": [
+    {
+      "src": "https://sc02.alicdn.com/kf/Ab79b861bb1784703b0519fbd9ee50344o.png",
+      "alt": "去掉促销边框、换成干净棚拍背景的透镜"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ad592018295024b5988ff052a6498f24cw.png",
+      "alt": "镜面已清除环境反光和戴手套的手"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A487e9f416b654a6f91a4f0e5cb368c34A.png",
+      "alt": "中性背景上按真实效果呈现的无色透镜"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/A5507640bff924d9dba6c5ccac4cac9819.png",
+      "alt": "保留原背景和构图、清理干净的透镜"
+    },
+    {
+      "src": "https://sc02.alicdn.com/kf/Ab0ef567c23a34e338479454a5b45c0776.png",
+      "alt": "最终修好的透镜，颜色统一、没有多余线条"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "一轮改一处",
+      "text": "这次修了 5 轮才完全满意，每轮只盯一个问题，改起来更可控。"
+    },
+    {
+      "title": "透明件要讲光学",
+      "text": "换背景会影响透明镜片的颜色，要按真实透光效果重画，不能只是去色。"
+    },
+    {
+      "title": "说清哪些不能动",
+      "text": "只想去掉某些东西时，明确说背景、角度、大小都保持原样，结果才不会跑偏。"
+    },
+    {
+      "title": "多个标题对比测",
+      "text": "广覆盖、场景、差异化、长尾几种标题各写一个，拿去做对比测试，看哪个点击更高。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "把图上的促销文字、边框和箭头都去掉，背景换成干净的【白色到浅灰】渐变。",
+      "note": "准备原始产品图。"
+    },
+    {
+      "prompt": "把图里的【手套/手/支架】和镜面反光都去掉，背景、产品大小、角度保持原样不要动。",
+      "note": "说清楚要去掉什么、哪些必须保留。"
+    },
+    {
+      "prompt": "这个镜片在【灰色】背景上不应该发蓝，按真实【透明亚克力/BK7 玻璃】的效果把颜色改过来，整个镜面颜色要统一。",
+      "note": "准备好镜片的真实材质。"
+    },
+    {
+      "prompt": "给关键词“【产品英文名】”写 4 个国际站标题，每个不超过 128 字符，分别侧重关键词覆盖、应用场景、差异化和长尾词。",
+      "note": "如有材质、直径、焦距等参数一起提供，可写进标题。"
+    }
+  ],
+  "pitfalls": [
+    "换成灰色背景后镜片显得发蓝，不符合透明材料的真实效果，需要单独再改一轮。",
+    "第一次去手套时连背景一起重做了，卖家要求保留原背景后又改了一次。",
+    "镜片上残留两条直线和中间边缘色差，到第 5 轮才清理干净。"
+  ],
+  "faq": [
+    {
+      "q": "为什么换了背景，镜片颜色也会变？",
+      "a": "透明镜片的颜色来自透过和反射的光。蓝色背景会让镜片显得发蓝，换成白色或灰色后，镜片要接近无色才真实。"
+    },
+    {
+      "q": "国际站标题有什么规则？",
+      "a": "不超过 128 个字符，不能有敏感或违禁词，主要单词首字母大写，介词小写。关键词堆砌会被降权，读起来要自然。"
+    },
+    {
+      "q": "为什么要写多个标题？",
+      "a": "不同写法吸引不同的买家。多准备几个标题轮流测试，能找出点击和转化最好的那个。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

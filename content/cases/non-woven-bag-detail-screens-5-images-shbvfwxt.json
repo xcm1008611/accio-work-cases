@@ -1,0 +1,129 @@
+{
+  "slug": "non-woven-bag-detail-screens-5-images-shbvfwxt",
+  "stage": "visual",
+  "source_url": "https://www.accio.com/wow/usecase-non-woven-bag-detail-screens-5-images-shbvfwxt.html",
+  "share_url": "https://www.accio.com/work/share/SHBvFWxtq1Zv",
+  "updated": "2026-12-02",
+  "prompt_count": 1,
+  "title": "一句话出 5 张无纺布袋详情页图，产品认得出",
+  "summary": "一位无纺布袋卖家要给国际站做详情页，一句话拿到 5 张风格统一、产品样子不走样的图。",
+  "role": "外贸工厂",
+  "industry": "包装印刷",
+  "platforms": [
+    "阿里国际站"
+  ],
+  "agent": "设计专家",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "张详情页图"
+    },
+    {
+      "value": "1",
+      "label": "轮对话"
+    },
+    {
+      "value": "5",
+      "label": "种图片用途"
+    }
+  ],
+  "background": "这位卖家做无纺布袋，在阿里国际站上架。他给了产品参考图，要求做详情页图时产品必须认得出来。",
+  "before": [
+    "每张袋子图都要拍摄、修图。",
+    "不同渠道的版式和文案要分开做。",
+    "渲染出来的袋子颜色和实物对不上。"
+  ],
+  "after": [
+    "一句话、一轮对话出了 5 张详情页图。",
+    "整套图用同一种视觉风格。",
+    "开头就讲明：产品要认得出来。"
+  ],
+  "steps": [
+    {
+      "prompt": "围绕这款无纺布袋，给阿里国际站做一套详情页图。",
+      "result": "一轮出了 5 张：主图、细节图、使用场景图、材质图和尺寸说明图。",
+      "table": {
+        "head": [
+          "序号",
+          "图片用途"
+        ],
+        "rows": [
+          [
+            "1",
+            "主图"
+          ],
+          [
+            "2",
+            "细节图"
+          ],
+          [
+            "3",
+            "使用场景图"
+          ],
+          [
+            "4",
+            "材质图"
+          ],
+          [
+            "5",
+            "尺寸说明图"
+          ]
+        ]
+      }
+    }
+  ],
+  "output": "交付 5 张详情页图，可用于国际站商品页，袋子的比例和颜色前后一致。",
+  "images": [
+    {
+      "src": "https://sc04.alicdn.com/kf/H57fa8f7466d24bd8b28f2a154bf5cbf2Z.jpg",
+      "alt": "无纺布袋第 1 张：主图"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/Hd87ea66bedf7404ca947433ddf7e854c4.jpg",
+      "alt": "无纺布袋第 2 张：细节图"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/H2f042c056ee24b26a1d0c40588c72e8ej/Wholesale-Customized-Recycled-Shopping-T-shirt-Non-Woven-Bag-With-Printing-Logo.jpg",
+      "alt": "无纺布袋第 3 张：使用场景图"
+    },
+    {
+      "src": "https://sc04.alicdn.com/kf/Hd56aca53193b41459b4fc8a99b428be6b.jpg",
+      "alt": "无纺布袋第 4 张：材质图"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "先讲底线再讲风格",
+      "text": "先说「产品要认得出来」，比写风格形容词更能让买家信服。"
+    },
+    {
+      "title": "主图详情分开要",
+      "text": "轮播主图和详情页回答不同问题，可以在同一次会话里一起要。"
+    },
+    {
+      "title": "卖点要能核实",
+      "text": "只放尺寸、材质这类能核对的内容，不编克重或环保认证。"
+    }
+  ],
+  "replay": [
+    {
+      "prompt": "围绕【产品名称】给【阿里国际站】做一套详情页图，包括主图、细节、使用场景、材质和尺寸说明，产品要认得出来、颜色按实物。",
+      "note": "准备清楚的产品参考图和尺寸、克重等规格。"
+    }
+  ],
+  "pitfalls": [
+    "图与图之间颜色光线仍有差别，发布前要和实物在日光下比对。"
+  ],
+  "faq": [
+    {
+      "q": "这些图能直接上国际站吗？",
+      "a": "可以，上传前按平台规则调尺寸和文字多少即可。"
+    },
+    {
+      "q": "能多做几张吗？",
+      "a": "能，在同一对话里提出，新图会沿用原风格。"
+    }
+  ],
+  "images_hidden": [],
+  "batch": 3
+}

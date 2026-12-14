@@ -1,0 +1,171 @@
+{
+  "name": "Accio Work 案例库",
+  "tagline": "国际站商家的 AI 实战手册",
+  "hero_title": "别人用 Accio Work\n做成了什么，怎么做的",
+  "hero_sub": "按你手上的事找：选品、发品、做图、回询盘、调广告、站外获客。每个案例都有对话步骤和能直接复制的提示词。",
+  "download_url": "https://www.accio-ai.com/work",
+  "official_cases_url": "https://www.accio.com/wow/usecase-index.html",
+  "official_cases_count": "5,998+",
+  "help_url": "https://zh.accio.com/wow/doc-help-center.html",
+  "agents_url": "https://zh.accio.com/wow/agents.html",
+  "pricing_url": "https://www.accio-ai.com/pricing",
+  "stages": [
+    {
+      "id": "research",
+      "name": "选品与市场调研",
+      "short": "选品调研",
+      "desc": "看趋势、找蓝海、摸清同行",
+      "icon": "search"
+    },
+    {
+      "id": "listing",
+      "name": "发品与标题优化",
+      "short": "发品优化",
+      "desc": "批量发品、关键词、标题和卖点",
+      "icon": "list"
+    },
+    {
+      "id": "visual",
+      "name": "主图、详情与视频",
+      "short": "图片视频",
+      "desc": "主图套图、店铺装修、产品视频",
+      "icon": "image"
+    },
+    {
+      "id": "inquiry",
+      "name": "询盘与客户跟进",
+      "short": "询盘客户",
+      "desc": "询盘分级、买家背调、批量跟进",
+      "icon": "chat"
+    },
+    {
+      "id": "ops",
+      "name": "店铺诊断与广告",
+      "short": "诊断广告",
+      "desc": "店铺体检、直通车降本、日报周报",
+      "icon": "chart"
+    },
+    {
+      "id": "growth",
+      "name": "建站与站外获客",
+      "short": "站外获客",
+      "desc": "独立站、开发信、领英、海关数据",
+      "icon": "globe"
+    },
+    {
+      "id": "supply",
+      "name": "货源与供应链",
+      "short": "货源供应",
+      "desc": "1688 找货、筛供应商、算到岸利润",
+      "icon": "box"
+    }
+  ],
+  "roles": [
+    "外贸工厂",
+    "贸易公司",
+    "外贸SOHO",
+    "跨境卖家",
+    "品牌出海"
+  ],
+  "featured": [
+    "alibaba-leads-sorted-181-inquiries-classified-auto-replied",
+    "complete-alibaba-image-sets-for-6-bag-product-lines",
+    "alibaba-ad-spend-optimized-cpc-cut-62-via-tiered-product-strategy",
+    "alibaba-b2b-listing-optimization-55-products-seo-compliance",
+    "alibaba-store-to-independent-b2b-site-full-strategy-design",
+    "soho-auto-parts-store-built-on-alibaba-with-1688-sourcing"
+  ],
+  "stories": [
+    {
+      "name": "金陈郸",
+      "role": "阿里国际站棒球赛道 TOP1",
+      "stage": "inquiry",
+      "text": "借助 Accio Work 深挖询盘背后的买家价值。通过精准背调和方案共创，拿下英国老牌体育商千万级采购，以及全美顶尖俱乐部的专属大单。"
+    },
+    {
+      "name": "王景田",
+      "role": "十年外贸老兵",
+      "stage": "inquiry",
+      "text": "新店开业 7 天，从一条看似寻常的 OEM 询盘里识别出政府采购背景，提前解决电池耐用性和合规风险，把 200 万意向单推进到验厂阶段。"
+    },
+    {
+      "name": "徐琛",
+      "role": "潮玩品牌创始人",
+      "stage": "inquiry",
+      "text": "25 人的初创团队，靠背调识别出匿名客户背后的国际赛事大单，快速打样，击败十几家老牌工厂，拿下国际级吉祥物采购合同。"
+    },
+    {
+      "name": "张乾超",
+      "role": "棒球帽卖家",
+      "stage": "research",
+      "text": "用“1 人 + 8 个智能体”重新出发，2 个月把 3000 多顶棒球帽卖到欧美和非洲。选品到设计压缩到 1 天，面对挪威客户时靠提前备好的几十款定制图样快速成单。"
+    },
+    {
+      "name": "温杰",
+      "role": "教培转型创业",
+      "stage": "listing",
+      "text": "智能体团队 7 分钟完成过去一周的产品上架与优化，9 分钟自动优化详情页，产品转化率提升一倍。"
+    },
+    {
+      "name": "李马辉",
+      "role": "体育用品创业者",
+      "stage": "visual",
+      "text": "把 1 个人的工作拆给智能体团队，“一人公司”长成一支小团队，健身器材的设计和销售稳步增长。"
+    }
+  ],
+  "start": {
+    "title": "新手入门",
+    "summary": "第一次用 Accio Work？按这四步走，半小时内跑通第一个任务。",
+    "sections": [
+      {
+        "title": "下载和登录",
+        "items": [
+          "电脑端功能最全：macOS 12 以上、Windows 10 以上（64 位）。临时用可以开网页版，手机 App 主要用来看进度和确认步骤。",
+          "国际站商家用国内版即可，人民币计价，内置 Qwen、DeepSeek、Kimi、MiniMax 等模型。",
+          "新用户有免费积分，可以先跑几个任务再决定要不要订阅。"
+        ],
+        "link": {
+          "text": "去官网下载",
+          "url": "https://www.accio-ai.com/work"
+        }
+      },
+      {
+        "title": "装上“国际站生意助手”并授权店铺",
+        "items": [
+          "在智能体列表里找到“国际站生意助手”，点安装。选品、发品、做图、经营分析都靠它。",
+          "第一次用到店铺数据时，按提示登录国际站后台完成授权。",
+          "要做图和视频用“设计专家”，要建独立站用“Accio建站专家”，要查买家背景用“深度研究专家”。"
+        ],
+        "link": {
+          "text": "查看全部官方智能体",
+          "url": "https://zh.accio.com/wow/agents.html"
+        }
+      },
+      {
+        "title": "权限先设成“每次询问”",
+        "items": [
+          "读文件、联网默认允许；写文件、运行命令、操作浏览器默认要你确认。",
+          "刚上手建议保持“每次询问”，尤其是批量发品、群发消息、开关广告这类会直接改店铺的操作。",
+          "跑顺之后，再把确定安全的操作改成“允许”。"
+        ],
+        "link": {
+          "text": "权限说明（帮助中心）",
+          "url": "https://zh.accio.com/wow/doc-help-center.html"
+        }
+      },
+      {
+        "title": "积分怎么花得值",
+        "items": [
+          "积分消耗和四件事有关：用的模型、任务复杂度、调用工具的次数、同时并行的数量。",
+          "批量任务先拿 1 到 2 个产品试跑，结果满意再放量。",
+          "一次把要求说清楚（产品、市场、数量、输出格式），返工最费积分。",
+          "套餐和积分数量以官网定价页为准。"
+        ],
+        "link": {
+          "text": "查看套餐和价格",
+          "url": "https://www.accio-ai.com/pricing"
+        }
+      }
+    ]
+  }
+}

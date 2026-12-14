@@ -1,0 +1,34 @@
+/* 颜色、字、版心。改品牌色只改这里。 */
+:root{
+  color-scheme:light;
+  --ink:#0b1416; --ink2:#3b4c4e; --ink3:#5b6b6c; --line:#e4edea; --bg:#f6faf8; --soft:#f1f7f5;
+  --green:#12a56b; --mint:#e3f7ee; --mint-d:#0a6e4c; --hot:#d9641c;
+  --edge:0 0 0 1px rgba(11,20,22,.05);
+  --ff:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*,::before,::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+/* 页面顶上那片青绿色的光 */
+body{margin:0;font:16px/1.7 var(--ff);color:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(620px 420px at 16% 60px,#b3f6f4 0,transparent 72%) no-repeat,radial-gradient(620px 420px at 42% 20px,#bdf5dc 0,transparent 72%) no-repeat,radial-gradient(700px 420px at 90% 0,#d7f9e6 0,transparent 70%) no-repeat,var(--bg)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+p,li,dd,dt,h1,h2,h3{overflow-wrap:anywhere}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+input{border:0;background:none;outline:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #06bfa1;outline-offset:2px;border-radius:8px}
+h1{font-size:clamp(32px,4.4vw,54px);line-height:1.18;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,40px);line-height:1.25;font-weight:850;letter-spacing:-.025em;text-wrap:balance}
+h3{font-size:18px;line-height:1.5;font-weight:700}
+.w{width:100%;max-width:1200px;margin-inline:auto;padding-inline:max(20px,min(4vw,48px))}
+.sec{padding-top:clamp(56px,7.5vw,104px)}
+.sec>h2{text-align:center;margin-bottom:clamp(24px,3vw,40px)}
+.mid{text-align:center}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:16px;top:-60px;z-index:30;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px}
+.skip:focus{top:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

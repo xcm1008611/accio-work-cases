@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ k.title }} #{{ r.id }}{% endblock %}
+{% block main %}
+<p class="back"><a href="/admin/{{ kind }}?status={{ r.status }}">← {{ k.title }}</a></p>
+<div class="split">
+  <section class="card">
+    <p class="meta">#{{ r.id }} · {{ r.created_at|t }} 提交</p>
+    <dl class="detail">
+      {% for col, label, show in k.fields %}
+      <div{% if col == k.fields[0][0] or col == 'detail' %} class="wide"{% endif %}><dt>{{ label }}</dt><dd>{{ r[col] or '—' }}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+  <form class="card handle" method="post" action="/admin/{{ kind }}/{{ r.id }}">
+    <input type="hidden" name="csrf" value="{{ me.csrf }}">
+    <fieldset class="seg"><legend>状态</legend>
+      {% for key, name in STATUSES %}<label><input type="radio" name="status" value="{{ key }}"{% if r.status == key %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
+    </fieldset>
+    <label>备注<textarea name="note" rows="5" maxlength="2000">{{ r.note }}</textarea></label>
+    <p class="acts"><button class="btn">保存</button>{% if ok %}<span class="msg" role="status">已保存</span>{% endif %}</p>
+    {% if logs %}
+    <ul class="logs">{% for l in logs %}<li><time>{{ l.at|t }}</time>{{ l.admin_name }}：{{ l.detail or l.action }}</li>{% endfor %}</ul>
+    {% endif %}
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,93 @@
+/* 顶栏、页脚 */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:var(--top)}
+.brand{display:flex;align-items:center;gap:6px;font-size:18px;white-space:nowrap}
+.brand b{font-weight:800;letter-spacing:-.01em}
+.brand span{margin-left:6px;padding-left:12px;border-left:1px solid #b9c5c2;font-size:15px}
+.nav{display:flex;gap:24px;margin-right:auto;height:100%}
+.nav a{display:flex;align-items:center;font-size:15px;color:var(--ink2);box-shadow:inset 0 0 0 transparent;white-space:nowrap}
+.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+.nav a[aria-current]{font-weight:650;box-shadow:inset 0 -3px 0 var(--ink)}
+.nav .abbr{display:none}
+.foot{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--ink2)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot a:hover{color:var(--ink);text-decoration:underline}
+@media(max-width:640px){
+  .top .wrap{gap:12px}
+  .top .btn,.nav .full,.brand span{display:none}
+  .nav{margin:0 0 0 auto;gap:4px}
+  .nav .abbr{display:inline}
+  .nav a{padding-inline:12px;font-size:16px}
+}
+
+/* 按钮和链接 */
+.ic{width:18px;height:18px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 22px;border-radius:99px;background:var(--ink);color:#fff;font-size:15px;font-weight:600;white-space:nowrap}
+.btn:hover{background:var(--deep2)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.top .btn{min-height:38px;padding-block:5px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.go{display:inline-flex;align-items:center;gap:5px;min-height:32px;color:var(--link);font-size:15px;font-weight:600}
+.go:hover{text-decoration:underline;text-underline-offset:4px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:26px}
+.search{position:relative;display:block}
+.search input{width:100%;height:54px;padding:0 60px 0 20px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-size:16px;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--ink3)}
+.search button,.search>.ic{position:absolute;right:5px;top:5px;width:44px;height:44px;display:grid;place-items:center;border-radius:8px}
+.search button{background:var(--ink);color:#fff}
+.search>.ic{padding:12px;pointer-events:none}
+
+/* 案例卡片：有图放图，没图放结果数字 */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.card{display:block}
+.pic{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/3;padding:20px;border-radius:var(--r);overflow:hidden;background:var(--mint);line-height:1.35}
+.pic b{font-size:52px;line-height:1.1;font-weight:750;letter-spacing:-.03em}
+.pic b.long{font-size:30px;letter-spacing:-.01em}
+.pic span{font-size:15px}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff;transition:transform .35s}
+.pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(11,20,22,.08);pointer-events:none}
+.st-research,.st-ops,.st-supply{background:var(--deep);color:#fff}
+.st-listing,.st-growth{background:var(--sky)}
+.card h3{margin-top:14px}
+.card p{margin-top:4px;color:var(--ink2);font-size:15px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card small{display:block;margin-top:8px;font-size:13px;color:var(--ink3)}
+.card:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.card:hover .pic img{transform:scale(1.03)}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr);gap:30px}.pic{aspect-ratio:3/2}.card .pic:not(:has(img)){aspect-ratio:auto;min-height:150px}}
+
+/* 对话：深绿气泡是用户说的，下面是它交出的结果 */
+.say{width:fit-content;max-width:min(100%,680px);padding:13px 18px;border-radius:18px 18px 18px 4px;background:var(--deep);color:#fff;font-weight:550;line-height:1.65}
+.reply{margin-top:16px}
+.reply>p{max-width:46em}
+.tbl{margin-top:16px;overflow-x:auto;border-block:1px solid var(--ink)}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+.tbl th,.tbl td{padding:10px 18px 10px 0;text-align:left;vertical-align:top;border-top:1px solid var(--line);min-width:6em}
+.tbl th{font-weight:650;border:0;white-space:nowrap}
+.tbl td:first-child{font-weight:550}
+
+/* 可复制的提示词 */
+.prompt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:start;margin-top:14px;padding:18px 18px 18px 20px;border-radius:var(--r);background:var(--mint-l)}
+.prompt p{white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt mark{background:#fff;color:var(--link);font-weight:600;border-radius:4px;padding:1px 3px}
+.prompt small{font-size:14px;color:var(--ink2)}
+@media(max-width:600px){.prompt{grid-template-columns:minmax(0,1fr)}.prompt .copy{order:1;justify-self:start}}
+.copy{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 16px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px;font-weight:600}
+.copy:hover{background:var(--deep2)}
+.copy.ok{background:var(--link)}
+
+/* 列表 */
+.dots li,.pit li{position:relative;padding-left:22px}
+.dots li+li,.pit li+li{margin-top:9px}
+.dots li::before{content:"";position:absolute;left:4px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.pit li::before{content:"!";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:50%;background:var(--hot);color:#fff;font-size:12px;font-weight:800;line-height:16px;text-align:center}
+.num{counter-reset:n}
+.num li{counter-increment:n;position:relative;padding-left:30px}
+.num li::before{content:counter(n);position:absolute;left:0;font-weight:700;color:var(--link)}
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 20px;padding:18px 22px;border-radius:var(--r);background:var(--soft)}
+.next span{font-size:14px;color:var(--ink2)}
+.next b{grid-column:1;font-weight:650}
+.next .ic{grid-area:1/2/3/3}
+.next:hover{background:var(--mint)}
