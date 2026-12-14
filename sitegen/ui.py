@@ -1,6 +1,7 @@
 """各页共用的零件：图标、图片、卡片、对话、表格、提示词、页面外壳。"""
 import hashlib
 import html
+import os
 import re
 
 from .content import ASSETS, SITE, STAGES
@@ -141,6 +142,10 @@ def script(base, name):
     return f'<script src="{base}assets/js/{name}.js?v={VER}" defer></script>'
 
 
+# 展示版（GitHub Pages）不让搜索引擎收录：生成时设 ACCIO_NOINDEX=1。不设时页面和原来一样
+NOINDEX = '<meta name="robots" content="noindex">\n' if os.environ.get("ACCIO_NOINDEX") else ""
+
+
 def page(title, body, base, active="", desc="", scripts=""):
     nav = "".join(f'<a href="{base}{u}"{" aria-current=page" if k == active else ""}>{t}</a>' for k, t, u in NAV)
     foot = "".join(link(SITE[k], t, ext=True) for k, t in (
@@ -152,7 +157,7 @@ def page(title, body, base, active="", desc="", scripts=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc or SITE['hero_sub'])}">
-<link rel="icon" href="{base}assets/favicon.svg">
+{NOINDEX}<link rel="icon" href="{base}assets/favicon.svg">
 <link rel="stylesheet" href="{base}assets/style.css?v={VER}">
 </head>
 <body>

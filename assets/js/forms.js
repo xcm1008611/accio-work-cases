@@ -11,7 +11,11 @@
       btn.disabled = true;
       say('正在提交…');
       fetch(form.dataset.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-        .then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (r) {
+          // 只放了页面、没接后端的地方（比如 GitHub 上的展示版）：接口不存在，直接说明白
+          if (r.status === 404 || r.status === 405) return { error: '这里是展示版，暂时还不能在线提交' };
+          return r.json().catch(function () { return {}; });
+        })
         .then(function (d) {
           if (d.ok) { form.reset(); say(form.dataset.ok); } else say(d.error || '没提交上，过一会儿再试', true);
         }, function () { say('没提交上，请检查网络后再试', true); })
