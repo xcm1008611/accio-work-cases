@@ -110,7 +110,7 @@ def build():
 <section class="lib-h w">
   <h1>用户案例</h1>
   <dl class="lstats">{totals}<div><dd>{len(STAGE_ORDER)}</dd><dt>业务环节</dt></div><div><dd>{n_scenes}</dd><dt>细分场景</dt></div></dl>
-  <label class="ask"><input type="search" id="q" placeholder="搜产品、平台或要做的事" aria-label="搜关键词"><span>{icon('search')}</span></label>
+  <label class="ask"><input type="search" id="q" autocomplete="off" placeholder="搜产品、平台或要做的事" aria-label="搜关键词"><span>{icon('search')}</span></label>
   <div class="tabs" id="stages" aria-label="业务环节">{stages}</div>
   <div class="tabs subs" id="scenes" aria-label="细分场景" hidden></div>
 </section>

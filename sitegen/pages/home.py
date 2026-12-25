@@ -148,7 +148,7 @@ def build():
 <section class="hero w">
   <h1>{title}</h1>
   <form class="ask" action="cases/index.html" role="search">
-    <input name="q" type="search" id="ask" placeholder="你想做什么？比如：给产品做一套主图" data-asks="{e('|'.join(ASKS))}" aria-label="搜索案例">
+    <input name="q" type="search" id="ask" autocomplete="off" placeholder="你想做什么？比如：给产品做一套主图" data-asks="{e('|'.join(ASKS))}" aria-label="搜索案例">
     <button type="submit" aria-label="搜索">{icon('up')}</button>
   </form>
   <ul class="counts">{counts()}</ul>
